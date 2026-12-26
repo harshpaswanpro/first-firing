@@ -1,0 +1,11 @@
+# What you can change without touching the code
+decision:
+  days: 7            # judge every new product on this many first days
+  settle_days: 28    # products already selling in the first four weeks of the file are not new
+  one_order: 0.5     # warn when one order is more than this share of a product's first sales
+
+study:
+  weeks: [1, 2, 3, 4, 6, 8]   # how long you could wait before deciding
+  later_days: [56, 182]       # the test: money taken from week 9 to week 26
+  min_orders: 3               # a launch counts when it gets at least this many orders in its first week
+  redraws: 1000
