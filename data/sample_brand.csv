@@ -1,0 +1,1388 @@
+date,order,product,units,amount
+2011-03-01,Bill 1,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-01,Bill 1,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-01,Bill 2,Pantry rolling pin,6,22.5
+2011-03-01,Bill 3,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-01,Bill 3,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-01,Bill 4,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-01,Bill 4,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-01,Bill 5,Pantry rolling pin,6,22.5
+2011-03-01,Bill 6,Pantry scrubbing brush,12,19.8
+2011-03-01,Bill 6,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-01,Bill 7,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-01,Bill 8,Pantry scrubbing brush,12,19.8
+2011-03-01,Bill 8,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-01,Bill 9,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-01,Bill 9,Set 3 song bird paper eggs assorted,3,8.85
+2011-03-02,Bill 10,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-02,Bill 11,Pantry rolling pin,6,22.5
+2011-03-02,Bill 12,Pantry rolling pin,6,22.5
+2011-03-02,Bill 12,Pantry scrubbing brush,12,19.8
+2011-03-02,Bill 13,Pantry rolling pin,6,22.5
+2011-03-02,Bill 13,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-02,Bill 14,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-02,Bill 15,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-02,Bill 15,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-02,Bill 16,Pantry scrubbing brush,2,3.3
+2011-03-02,Bill 17,Set 3 song bird paper eggs assorted,12,35.4
+2011-03-02,Bill 18,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-02,Bill 19,Set 3 paper vintage chick paper egg,-12,-30.6
+2011-03-02,Bill 20,Set 3 song bird paper eggs assorted,6,15.3
+2011-03-03,Bill 21,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-03,Bill 22,Set 3 paper vintage chick paper egg,1,5.79
+2011-03-03,Bill 23,Pantry scrubbing brush,1,1.65
+2011-03-03,Bill 24,Pantry rolling pin,72,244.08
+2011-03-03,Bill 24,Pantry scrubbing brush,144,208.8
+2011-03-03,Bill 25,Set 3 paper vintage chick paper egg,2,5.9
+2011-03-03,Bill 26,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-03,Bill 26,Set 3 song bird paper eggs assorted,3,8.85
+2011-03-03,Bill 27,Set 3 paper vintage chick paper egg,-1,-2.95
+2011-03-03,Bill 27,Set 3 song bird paper eggs assorted,-1,-2.95
+2011-03-03,Bill 28,Pantry rolling pin,6,22.5
+2011-03-04,Bill 29,Pantry rolling pin,6,22.5
+2011-03-04,Bill 29,Pantry scrubbing brush,12,19.8
+2011-03-04,Bill 29,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-04,Bill 29,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-04,Bill 30,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-04,Bill 31,Pantry rolling pin,2,7.5
+2011-03-04,Bill 31,Pantry scrubbing brush,2,3.3
+2011-03-04,Bill 32,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-04,Bill 33,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-04,Bill 34,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-04,Bill 35,Pantry scrubbing brush,12,19.8
+2011-03-04,Bill 36,Pantry rolling pin,6,22.5
+2011-03-06,Bill 37,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-06,Bill 38,Pantry scrubbing brush,6,9.9
+2011-03-06,Bill 39,Pantry scrubbing brush,2,3.3
+2011-03-06,Bill 40,Set 3 paper vintage chick paper egg,4,11.8
+2011-03-07,Bill 41,Pantry rolling pin,6,22.5
+2011-03-07,Bill 41,Pantry scrubbing brush,12,19.8
+2011-03-07,Bill 42,Pantry rolling pin,6,22.5
+2011-03-07,Bill 43,Pantry scrubbing brush,2,3.3
+2011-03-07,Bill 44,Pantry scrubbing brush,12,19.8
+2011-03-07,Bill 45,Pantry rolling pin,1,7.46
+2011-03-07,Bill 45,Pantry scrubbing brush,2,6.58
+2011-03-07,Bill 45,Pantry scrubbing brush,3,4.95
+2011-03-07,Bill 46,Pantry rolling pin,1,3.75
+2011-03-07,Bill 46,Pantry scrubbing brush,1,1.65
+2011-03-07,Bill 47,Pantry rolling pin,1,7.46
+2011-03-07,Bill 47,Pantry scrubbing brush,2,6.58
+2011-03-07,Bill 47,Set 3 paper vintage chick paper egg,1,5.79
+2011-03-07,Bill 47,Set 3 song bird paper eggs assorted,1,5.79
+2011-03-07,Bill 48,Pantry rolling pin,24,81.36
+2011-03-07,Bill 48,Pantry scrubbing brush,48,69.6
+2011-03-08,Bill 49,Pantry scrubbing brush,12,19.8
+2011-03-08,Bill 50,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-08,Bill 51,Pantry rolling pin,6,22.5
+2011-03-08,Bill 52,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-08,Bill 53,Pantry scrubbing brush,12,19.8
+2011-03-08,Bill 53,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-08,Bill 53,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-08,Bill 54,Pantry scrubbing brush,1,1.65
+2011-03-08,Bill 55,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-08,Bill 55,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-08,Bill 56,Pantry scrubbing brush,12,19.8
+2011-03-08,Bill 57,Pantry scrubbing brush,12,19.8
+2011-03-08,Bill 58,Set 3 paper vintage chick paper egg,4,11.8
+2011-03-08,Bill 58,Set 3 song bird paper eggs assorted,4,11.8
+2011-03-08,Bill 59,Set 3 paper vintage chick paper egg,48,122.4
+2011-03-08,Bill 60,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-09,Bill 61,Pantry rolling pin,6,22.5
+2011-03-09,Bill 62,Pantry rolling pin,6,22.5
+2011-03-09,Bill 63,Pantry rolling pin,4,15.0
+2011-03-09,Bill 64,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-09,Bill 64,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-09,Bill 65,Pantry rolling pin,1,7.46
+2011-03-09,Bill 66,Pantry rolling pin,-6,-22.5
+2011-03-09,Bill 67,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-09,Bill 68,Pantry scrubbing brush,12,19.8
+2011-03-09,Bill 69,Set 3 song bird paper eggs assorted,2,5.9
+2011-03-09,Bill 70,Pantry scrubbing brush,2,3.3
+2011-03-09,Bill 71,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-10,Bill 72,Pantry scrubbing brush,1,3.29
+2011-03-10,Bill 73,Pantry rolling pin,6,22.5
+2011-03-10,Bill 73,Pantry scrubbing brush,12,19.8
+2011-03-10,Bill 74,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-10,Bill 74,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-10,Bill 75,Set 3 song bird paper eggs assorted,24,70.8
+2011-03-10,Bill 76,Set 3 song bird paper eggs assorted,-6,-17.7
+2011-03-10,Bill 77,Pantry scrubbing brush,24,39.6
+2011-03-10,Bill 78,Pantry scrubbing brush,2,3.3
+2011-03-11,Bill 79,Pantry rolling pin,12,45.0
+2011-03-11,Bill 79,Pantry scrubbing brush,24,39.6
+2011-03-11,Bill 80,Pantry scrubbing brush,12,19.8
+2011-03-11,Bill 81,Pantry rolling pin,12,45.0
+2011-03-11,Bill 81,Pantry scrubbing brush,24,39.6
+2011-03-11,Bill 82,Pantry scrubbing brush,2,3.3
+2011-03-11,Bill 83,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-11,Bill 83,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-11,Bill 84,Pantry scrubbing brush,1,1.65
+2011-03-13,Bill 85,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-13,Bill 85,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-13,Bill 86,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-13,Bill 86,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-14,Bill 87,Pantry scrubbing brush,48,69.6
+2011-03-14,Bill 88,Pantry scrubbing brush,1,1.65
+2011-03-14,Bill 88,Pantry scrubbing brush,1,1.65
+2011-03-14,Bill 89,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-14,Bill 90,Pantry scrubbing brush,12,19.8
+2011-03-14,Bill 91,Pantry scrubbing brush,1,1.65
+2011-03-15,Bill 92,Pantry scrubbing brush,12,19.8
+2011-03-15,Bill 93,Pantry rolling pin,6,22.5
+2011-03-15,Bill 93,Pantry scrubbing brush,12,19.8
+2011-03-15,Bill 94,Pantry rolling pin,6,22.5
+2011-03-15,Bill 95,Pantry rolling pin,6,22.5
+2011-03-15,Bill 95,Pantry scrubbing brush,12,19.8
+2011-03-15,Bill 96,Pantry scrubbing brush,12,19.8
+2011-03-15,Bill 97,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-15,Bill 98,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-15,Bill 98,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-15,Bill 99,Pantry rolling pin,6,22.5
+2011-03-15,Bill 99,Pantry scrubbing brush,12,19.8
+2011-03-16,Bill 100,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-16,Bill 101,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-16,Bill 102,Set 3 paper vintage chick paper egg,2,5.9
+2011-03-16,Bill 102,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-16,Bill 103,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-16,Bill 104,Set 3 song bird paper eggs assorted,48,122.4
+2011-03-17,Bill 105,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-17,Bill 105,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-17,Bill 106,Pantry scrubbing brush,1,3.29
+2011-03-17,Bill 107,Set 3 paper vintage chick paper egg,4,11.8
+2011-03-17,Bill 108,Set 3 song bird paper eggs assorted,1,5.79
+2011-03-17,Bill 109,Set 3 paper vintage chick paper egg,-1,-2.95
+2011-03-18,Bill 110,Pantry scrubbing brush,12,19.8
+2011-03-18,Bill 111,Pantry rolling pin,1,3.75
+2011-03-18,Bill 112,Pantry rolling pin,12,45.0
+2011-03-18,Bill 113,Pantry scrubbing brush,12,19.8
+2011-03-20,Bill 114,Pantry rolling pin,2,14.92
+2011-03-20,Bill 114,Pantry scrubbing brush,1,3.29
+2011-03-20,Bill 114,Set 3 paper vintage chick paper egg,1,5.79
+2011-03-20,Bill 115,Pantry rolling pin,12,45.0
+2011-03-20,Bill 115,Pantry scrubbing brush,12,19.8
+2011-03-20,Bill 116,Pantry scrubbing brush,12,19.8
+2011-03-20,Bill 117,Pantry scrubbing brush,2,3.3
+2011-03-20,Bill 118,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-20,Bill 119,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-20,Bill 119,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-20,Bill 120,Pantry rolling pin,6,22.5
+2011-03-20,Bill 120,Pantry scrubbing brush,12,19.8
+2011-03-21,Bill 121,Pantry rolling pin,6,22.5
+2011-03-21,Bill 121,Pantry scrubbing brush,12,19.8
+2011-03-21,Bill 122,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-21,Bill 123,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-21,Bill 124,Set 3 paper vintage chick paper egg,2,5.9
+2011-03-21,Bill 125,Set 3 paper vintage chick paper egg,24,70.8
+2011-03-21,Bill 125,Set 3 song bird paper eggs assorted,24,70.8
+2011-03-21,Bill 126,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-21,Bill 127,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-21,Bill 128,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-21,Bill 128,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-22,Bill 129,Set 3 paper vintage chick paper egg,1,5.79
+2011-03-22,Bill 130,Pantry scrubbing brush,1,3.29
+2011-03-22,Bill 131,Pantry rolling pin,3,11.25
+2011-03-22,Bill 131,Pantry scrubbing brush,4,6.6
+2011-03-22,Bill 132,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-22,Bill 133,Pantry rolling pin,1,3.75
+2011-03-22,Bill 133,Pantry scrubbing brush,2,3.3
+2011-03-22,Bill 133,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-22,Bill 134,Pantry scrubbing brush,1,3.29
+2011-03-22,Bill 135,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-22,Bill 135,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-22,Bill 136,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-22,Bill 136,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-23,Bill 137,Pantry rolling pin,6,22.5
+2011-03-23,Bill 137,Pantry scrubbing brush,6,9.9
+2011-03-23,Bill 138,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-24,Bill 139,Set 3 song bird paper eggs assorted,18,53.1
+2011-03-24,Bill 140,Pantry rolling pin,6,22.5
+2011-03-24,Bill 141,Pantry rolling pin,6,22.5
+2011-03-24,Bill 141,Pantry scrubbing brush,12,19.8
+2011-03-24,Bill 142,Pantry rolling pin,6,22.5
+2011-03-24,Bill 143,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-24,Bill 144,Pantry rolling pin,6,22.5
+2011-03-24,Bill 145,Pantry rolling pin,6,22.5
+2011-03-24,Bill 146,Pantry rolling pin,-4,-15.0
+2011-03-24,Bill 147,Pantry scrubbing brush,1,1.65
+2011-03-25,Bill 148,Set 3 paper vintage chick paper egg,2,11.58
+2011-03-25,Bill 149,Pantry rolling pin,6,22.5
+2011-03-25,Bill 149,Pantry scrubbing brush,12,19.8
+2011-03-25,Bill 150,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-25,Bill 150,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-25,Bill 151,Pantry scrubbing brush,1,3.29
+2011-03-25,Bill 151,Set 3 paper vintage chick paper egg,2,11.58
+2011-03-25,Bill 152,Set 3 song bird paper eggs assorted,6,17.7
+2011-03-25,Bill 153,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-25,Bill 154,Set 3 paper vintage chick paper egg,-12,-35.4
+2011-03-25,Bill 154,Set 3 song bird paper eggs assorted,-12,-35.4
+2011-03-25,Bill 155,Pantry scrubbing brush,12,19.8
+2011-03-27,Bill 156,Pantry scrubbing brush,2,3.3
+2011-03-27,Bill 157,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-28,Bill 158,Pantry rolling pin,6,22.5
+2011-03-28,Bill 159,Pantry scrubbing brush,1,1.65
+2011-03-28,Bill 160,Pantry scrubbing brush,2,3.3
+2011-03-28,Bill 161,Set 3 paper vintage chick paper egg,2,11.58
+2011-03-28,Bill 162,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-28,Bill 163,Pantry scrubbing brush,12,19.8
+2011-03-28,Bill 164,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-28,Bill 165,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-28,Bill 166,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-28,Bill 167,Set 3 paper vintage chick paper egg,2,5.9
+2011-03-28,Bill 168,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-28,Bill 169,Pantry rolling pin,1,3.75
+2011-03-29,Bill 170,Pantry rolling pin,6,22.5
+2011-03-29,Bill 171,Pantry scrubbing brush,17,67.15
+2011-03-29,Bill 172,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-29,Bill 173,Set 3 paper vintage chick paper egg,1,5.79
+2011-03-29,Bill 174,Set 3 song bird paper eggs assorted,48,122.4
+2011-03-29,Bill 175,Pantry scrubbing brush,6,9.9
+2011-03-29,Bill 176,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-29,Bill 177,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-30,Bill 178,Set 3 song bird paper eggs assorted,3,8.85
+2011-03-30,Bill 179,Pantry rolling pin,1,3.75
+2011-03-30,Bill 180,Pantry scrubbing brush,1,3.29
+2011-03-30,Bill 181,Pantry rolling pin,3,11.25
+2011-03-30,Bill 182,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-30,Bill 183,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-30,Bill 183,Set 3 song bird paper eggs assorted,1,2.95
+2011-03-30,Bill 184,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-30,Bill 185,Pantry rolling pin,6,22.5
+2011-03-30,Bill 186,Pantry scrubbing brush,12,19.8
+2011-03-31,Bill 187,Set 3 paper vintage chick paper egg,6,17.7
+2011-03-31,Bill 188,Pantry scrubbing brush,-12,-19.8
+2011-03-31,Bill 189,Pantry rolling pin,6,22.5
+2011-03-31,Bill 190,Pantry rolling pin,6,22.5
+2011-03-31,Bill 191,Pantry rolling pin,18,67.5
+2011-03-31,Bill 192,Set 3 paper vintage chick paper egg,12,35.4
+2011-03-31,Bill 192,Set 3 song bird paper eggs assorted,12,35.4
+2011-03-31,Bill 193,Set 3 paper vintage chick paper egg,1,2.95
+2011-03-31,Bill 194,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-31,Bill 195,Set 3 paper vintage chick paper egg,3,8.85
+2011-03-31,Bill 196,Set 3 paper vintage chick paper egg,2,5.9
+2011-03-31,Bill 196,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-01,Bill 197,Pantry scrubbing brush,2,3.3
+2011-04-01,Bill 197,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-01,Bill 197,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-01,Bill 198,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-01,Bill 198,Set 3 song bird paper eggs assorted,6,17.7
+2011-04-01,Bill 199,Set 3 paper vintage chick paper egg,10,29.5
+2011-04-01,Bill 200,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-01,Bill 200,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-01,Bill 201,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-01,Bill 202,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-03,Bill 203,Set 3 paper vintage chick paper egg,48,122.4
+2011-04-03,Bill 204,Pantry scrubbing brush,2,3.3
+2011-04-03,Bill 204,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-04,Bill 205,Pantry scrubbing brush,12,19.8
+2011-04-04,Bill 206,Set 3 paper vintage chick paper egg,1,5.79
+2011-04-04,Bill 206,Set 3 song bird paper eggs assorted,1,5.79
+2011-04-04,Bill 207,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-04,Bill 208,Pantry rolling pin,6,22.5
+2011-04-04,Bill 209,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-04,Bill 209,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-04,Bill 210,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-05,Bill 211,Pantry scrubbing brush,4,6.6
+2011-04-05,Bill 212,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-05,Bill 213,Pantry rolling pin,1,7.46
+2011-04-05,Bill 214,Pantry rolling pin,6,22.5
+2011-04-05,Bill 215,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-05,Bill 216,Pantry rolling pin,6,22.5
+2011-04-05,Bill 217,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-05,Bill 218,Pantry rolling pin,6,22.5
+2011-04-05,Bill 218,Pantry scrubbing brush,12,19.8
+2011-04-05,Bill 219,Pantry scrubbing brush,48,69.6
+2011-04-06,Bill 220,Pantry rolling pin,1,7.46
+2011-04-06,Bill 221,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-06,Bill 222,Set 3 paper vintage chick paper egg,3,8.85
+2011-04-06,Bill 222,Set 3 song bird paper eggs assorted,3,8.85
+2011-04-06,Bill 223,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-06,Bill 223,Set 3 song bird paper eggs assorted,6,17.7
+2011-04-07,Bill 224,Pantry scrubbing brush,1,3.29
+2011-04-07,Bill 225,Pantry rolling pin,6,22.5
+2011-04-07,Bill 225,Pantry scrubbing brush,24,39.6
+2011-04-07,Bill 226,Set 3 song bird paper eggs assorted,3,8.85
+2011-04-07,Bill 227,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-07,Bill 227,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-07,Bill 228,Set 3 paper vintage chick paper egg,12,35.4
+2011-04-07,Bill 229,Pantry scrubbing brush,1,1.65
+2011-04-07,Bill 229,Set 3 paper vintage chick paper egg,3,8.85
+2011-04-07,Bill 229,Set 3 song bird paper eggs assorted,3,8.85
+2011-04-07,Bill 230,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-07,Bill 230,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-07,Bill 231,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-07,Bill 232,Pantry rolling pin,6,22.5
+2011-04-07,Bill 233,Pantry scrubbing brush,1,1.65
+2011-04-08,Bill 234,Pantry rolling pin,1,7.46
+2011-04-08,Bill 235,Set 3 paper vintage chick paper egg,1,5.79
+2011-04-08,Bill 236,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-08,Bill 236,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-08,Bill 237,Set 3 paper vintage chick paper egg,12,35.4
+2011-04-08,Bill 237,Set 3 song bird paper eggs assorted,12,35.4
+2011-04-10,Bill 238,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-10,Bill 238,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-10,Bill 239,Pantry rolling pin,4,15.0
+2011-04-10,Bill 239,Pantry scrubbing brush,6,9.9
+2011-04-11,Bill 240,Pantry rolling pin,6,22.5
+2011-04-11,Bill 241,Pantry rolling pin,1,3.75
+2011-04-11,Bill 242,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-11,Bill 243,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-11,Bill 244,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-11,Bill 245,Pantry rolling pin,6,22.5
+2011-04-11,Bill 246,Pantry scrubbing brush,6,9.9
+2011-04-11,Bill 247,Set 3 song bird paper eggs assorted,4,11.8
+2011-04-11,Bill 248,Pantry rolling pin,-6,-22.5
+2011-04-11,Bill 249,Jumbo bag alphabet,10,20.8
+2011-04-12,Bill 250,Pantry scrubbing brush,1,1.65
+2011-04-12,Bill 251,Jumbo bag alphabet,10,20.8
+2011-04-12,Bill 252,Set 3 paper vintage chick paper egg,36,106.2
+2011-04-12,Bill 252,Set 3 song bird paper eggs assorted,36,106.2
+2011-04-12,Bill 253,Jumbo bag alphabet,20,41.6
+2011-04-12,Bill 254,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-12,Bill 255,Set 3 paper vintage chick paper egg,4,11.8
+2011-04-12,Bill 256,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-12,Bill 257,Jumbo bag alphabet,20,41.6
+2011-04-12,Bill 258,Pantry scrubbing brush,1,1.65
+2011-04-12,Bill 259,Jumbo bag alphabet,20,41.6
+2011-04-12,Bill 260,Jumbo bag alphabet,10,20.8
+2011-04-12,Bill 261,Jumbo bag alphabet,100,179.0
+2011-04-13,Bill 262,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-13,Bill 262,Set 3 paper vintage chick paper egg,1,2.95
+2011-04-13,Bill 263,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-13,Bill 263,Set 3 song bird paper eggs assorted,6,17.7
+2011-04-13,Bill 264,Pantry rolling pin,1,3.75
+2011-04-13,Bill 265,Pantry scrubbing brush,12,19.8
+2011-04-13,Bill 266,Jumbo bag alphabet,10,20.8
+2011-04-13,Bill 267,Jumbo bag alphabet,100,165.0
+2011-04-13,Bill 268,Jumbo bag alphabet,10,20.8
+2011-04-13,Bill 269,Jumbo bag alphabet,10,20.8
+2011-04-14,Bill 270,Pantry scrubbing brush,5,8.25
+2011-04-14,Bill 271,Pantry scrubbing brush,1,1.65
+2011-04-14,Bill 272,Jumbo bag alphabet,2,4.16
+2011-04-14,Bill 272,Pantry scrubbing brush,1,1.65
+2011-04-14,Bill 273,Set 3 paper vintage chick paper egg,3,8.85
+2011-04-14,Bill 273,Set 3 song bird paper eggs assorted,3,8.85
+2011-04-14,Bill 274,Set 3 paper vintage chick paper egg,5,14.75
+2011-04-14,Bill 274,Set 3 song bird paper eggs assorted,5,14.75
+2011-04-14,Bill 275,Jumbo bag alphabet,6,12.48
+2011-04-14,Bill 276,Set 3 paper vintage chick paper egg,12,35.4
+2011-04-14,Bill 276,Set 3 song bird paper eggs assorted,12,35.4
+2011-04-14,Bill 277,Jumbo bag alphabet,100,179.0
+2011-04-14,Bill 278,Jumbo bag alphabet,10,20.8
+2011-04-14,Bill 279,Jumbo bag alphabet,2,4.16
+2011-04-15,Bill 280,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-15,Bill 280,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-15,Bill 281,Pantry scrubbing brush,1,1.65
+2011-04-15,Bill 282,Jumbo bag alphabet,10,19.5
+2011-04-15,Bill 283,Jumbo bag alphabet,2,4.16
+2011-04-15,Bill 284,Jumbo bag alphabet,10,20.8
+2011-04-17,Bill 285,Jumbo bag alphabet,1,2.08
+2011-04-17,Bill 286,Pantry scrubbing brush,12,19.8
+2011-04-17,Bill 287,Jumbo bag alphabet,2,4.16
+2011-04-18,Bill 288,Pantry rolling pin,1,7.46
+2011-04-18,Bill 288,Pantry scrubbing brush,1,3.29
+2011-04-18,Bill 288,Set 3 paper vintage chick paper egg,2,11.58
+2011-04-18,Bill 289,Pantry rolling pin,1,7.46
+2011-04-18,Bill 289,Pantry scrubbing brush,1,3.29
+2011-04-18,Bill 289,Set 3 paper vintage chick paper egg,3,17.37
+2011-04-18,Bill 290,Jumbo bag alphabet,1,4.13
+2011-04-18,Bill 291,Pantry rolling pin,6,22.5
+2011-04-18,Bill 292,Jumbo bag alphabet,1,2.08
+2011-04-18,Bill 293,Set 3 paper vintage chick paper egg,1,5.79
+2011-04-18,Bill 294,Jumbo bag alphabet,10,20.8
+2011-04-18,Bill 295,Jumbo bag alphabet,1,2.08
+2011-04-18,Bill 296,Jumbo bag alphabet,1,4.13
+2011-04-18,Bill 296,Pantry scrubbing brush,1,3.29
+2011-04-18,Bill 297,Pantry scrubbing brush,1,1.65
+2011-04-18,Bill 297,Set 3 song bird paper eggs assorted,1,2.95
+2011-04-18,Bill 298,Jumbo bag alphabet,10,20.8
+2011-04-18,Bill 299,Pantry rolling pin,2,7.5
+2011-04-18,Bill 299,Pantry scrubbing brush,3,4.95
+2011-04-18,Bill 300,Jumbo bag alphabet,2,4.16
+2011-04-19,Bill 301,Jumbo bag alphabet,1,4.13
+2011-04-19,Bill 301,Pantry rolling pin,1,7.46
+2011-04-19,Bill 302,Jumbo bag alphabet,5,10.4
+2011-04-19,Bill 302,Pantry scrubbing brush,1,1.65
+2011-04-19,Bill 302,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-19,Bill 302,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-19,Bill 303,Jumbo bag alphabet,100,179.0
+2011-04-19,Bill 304,Pantry rolling pin,1,3.75
+2011-04-19,Bill 304,Pantry scrubbing brush,2,3.3
+2011-04-19,Bill 304,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-19,Bill 305,Jumbo bag alphabet,1,4.13
+2011-04-19,Bill 306,Set 3 paper vintage chick paper egg,6,17.7
+2011-04-19,Bill 307,Jumbo bag alphabet,10,20.8
+2011-04-19,Bill 308,Pantry rolling pin,1,3.75
+2011-04-20,Bill 309,Jumbo bag alphabet,10,20.8
+2011-04-20,Bill 310,Jumbo bag alphabet,10,20.8
+2011-04-20,Bill 311,Jumbo bag alphabet,10,20.8
+2011-04-20,Bill 312,Jumbo bag alphabet,10,19.5
+2011-04-20,Bill 313,Jumbo bag alphabet,10,20.8
+2011-04-20,Bill 314,Jumbo bag alphabet,10,20.8
+2011-04-20,Bill 315,Jumbo bag alphabet,10,19.5
+2011-04-21,Bill 316,Pantry rolling pin,1,3.75
+2011-04-21,Bill 317,Pantry rolling pin,6,22.5
+2011-04-21,Bill 317,Pantry scrubbing brush,12,19.8
+2011-04-21,Bill 318,Jumbo bag alphabet,1,4.13
+2011-04-21,Bill 319,Set 3 paper vintage chick paper egg,4,11.8
+2011-04-21,Bill 320,Set 3 paper vintage chick paper egg,2,5.9
+2011-04-21,Bill 320,Set 3 song bird paper eggs assorted,2,5.9
+2011-04-21,Bill 321,Pantry rolling pin,6,22.5
+2011-04-21,Bill 322,Jumbo bag alphabet,10,20.8
+2011-04-21,Bill 323,Jumbo bag alphabet,13,27.04
+2011-04-21,Bill 324,Jumbo bag alphabet,10,20.8
+2011-04-21,Bill 325,Jumbo bag alphabet,10,20.8
+2011-04-21,Bill 326,Jumbo bag alphabet,20,39.0
+2011-04-21,Bill 327,Jumbo bag alphabet,10,19.5
+2011-04-21,Bill 328,Jumbo bag alphabet,10,20.8
+2011-04-26,Bill 329,Pantry rolling pin,6,22.5
+2011-04-26,Bill 329,Pantry scrubbing brush,12,19.8
+2011-04-26,Bill 330,Pantry scrubbing brush,1,1.65
+2011-04-26,Bill 331,Jumbo bag alphabet,10,19.5
+2011-04-26,Bill 332,Jumbo bag alphabet,10,20.8
+2011-04-26,Bill 333,Jumbo bag alphabet,2,4.16
+2011-04-26,Bill 334,Jumbo bag alphabet,2,4.16
+2011-04-26,Bill 335,Jumbo bag alphabet,10,20.8
+2011-04-27,Bill 336,Pantry scrubbing brush,8,13.2
+2011-04-27,Bill 337,Jumbo bag alphabet,10,20.8
+2011-04-27,Bill 338,Jumbo bag alphabet,2,4.16
+2011-04-27,Bill 339,Jumbo bag alphabet,30,49.5
+2011-04-27,Bill 340,Jumbo bag alphabet,10,20.8
+2011-04-27,Bill 341,Jumbo bag alphabet,10,20.8
+2011-04-28,Bill 342,Pantry rolling pin,6,22.5
+2011-04-28,Bill 343,Jumbo bag alphabet,10,20.8
+2011-04-28,Bill 344,Jumbo bag alphabet,10,20.8
+2011-04-28,Bill 345,Jumbo bag alphabet,3,6.24
+2011-05-01,Bill 346,Jumbo bag alphabet,20,41.6
+2011-05-01,Bill 347,Jumbo bag alphabet,1,2.08
+2011-05-01,Bill 348,Jumbo bag alphabet,2,4.16
+2011-05-03,Bill 349,Jumbo bag alphabet,10,19.5
+2011-05-03,Bill 350,Jumbo bag alphabet,2,8.26
+2011-05-03,Bill 351,Pantry rolling pin,6,22.5
+2011-05-03,Bill 352,Pantry rolling pin,6,22.5
+2011-05-03,Bill 353,Pantry rolling pin,6,22.5
+2011-05-03,Bill 354,Jumbo bag alphabet,10,20.8
+2011-05-03,Bill 355,Pantry rolling pin,-6,-22.5
+2011-05-03,Bill 355,Pantry scrubbing brush,-12,-19.8
+2011-05-03,Bill 356,Jumbo bag alphabet,200,358.0
+2011-05-03,Bill 357,Jumbo bag alphabet,10,20.8
+2011-05-04,Bill 358,Pantry rolling pin,6,22.5
+2011-05-04,Bill 359,Pantry rolling pin,6,22.5
+2011-05-04,Bill 360,Jumbo bag alphabet,20,41.6
+2011-05-04,Bill 361,Jumbo bag alphabet,10,20.8
+2011-05-04,Bill 362,Jumbo bag alphabet,6,12.48
+2011-05-04,Bill 363,Pantry rolling pin,6,22.5
+2011-05-04,Bill 364,Jumbo bag alphabet,5,10.4
+2011-05-04,Bill 365,Jumbo bag alphabet,1,2.08
+2011-05-04,Bill 366,Jumbo bag alphabet,10,20.8
+2011-05-05,Bill 367,Jumbo bag alphabet,2,4.16
+2011-05-05,Bill 367,Pantry scrubbing brush,4,6.6
+2011-05-05,Bill 368,Jumbo bag alphabet,1,4.13
+2011-05-05,Bill 368,Pantry scrubbing brush,1,3.29
+2011-05-05,Bill 369,Jumbo bag alphabet,3,12.39
+2011-05-05,Bill 370,Jumbo bag alphabet,2,8.26
+2011-05-05,Bill 371,Jumbo bag alphabet,10,20.8
+2011-05-05,Bill 372,Pantry rolling pin,12,45.0
+2011-05-05,Bill 373,Jumbo bag alphabet,5,10.4
+2011-05-05,Bill 374,Pantry scrubbing brush,1,1.65
+2011-05-05,Bill 375,Pantry scrubbing brush,2,3.3
+2011-05-06,Bill 376,Jumbo bag alphabet,1,4.13
+2011-05-06,Bill 376,Jumbo bag pears,6,12.48
+2011-05-06,Bill 376,Jumbo bag vintage leaf,8,16.64
+2011-05-06,Bill 377,Jumbo bag pears,10,20.8
+2011-05-06,Bill 377,Jumbo bag vintage leaf,3,6.24
+2011-05-06,Bill 378,Jumbo bag alphabet,2,8.26
+2011-05-06,Bill 378,Jumbo bag pears,4,8.32
+2011-05-06,Bill 378,Jumbo bag vintage leaf,9,18.72
+2011-05-06,Bill 378,Pantry rolling pin,1,7.46
+2011-05-06,Bill 379,Jumbo bag alphabet,1,2.08
+2011-05-06,Bill 380,Jumbo bag alphabet,10,20.8
+2011-05-06,Bill 381,Pantry rolling pin,6,22.5
+2011-05-06,Bill 382,Pantry rolling pin,1,3.75
+2011-05-06,Bill 383,Jumbo bag alphabet,1,2.08
+2011-05-06,Bill 384,Jumbo bag alphabet,10,20.8
+2011-05-08,Bill 385,Pantry scrubbing brush,1,1.65
+2011-05-08,Bill 386,Pantry scrubbing brush,2,3.3
+2011-05-08,Bill 387,Jumbo bag alphabet,30,62.4
+2011-05-08,Bill 388,Pantry rolling pin,1,3.75
+2011-05-08,Bill 388,Pantry scrubbing brush,1,1.65
+2011-05-08,Bill 389,Jumbo bag pears,3,6.24
+2011-05-08,Bill 389,Jumbo bag vintage leaf,4,8.32
+2011-05-08,Bill 389,Pantry scrubbing brush,1,1.65
+2011-05-08,Bill 390,Jumbo bag pears,10,20.8
+2011-05-08,Bill 390,Jumbo bag vintage leaf,10,20.8
+2011-05-08,Bill 391,Jumbo bag vintage leaf,20,41.6
+2011-05-08,Bill 392,Jumbo bag alphabet,10,19.5
+2011-05-08,Bill 392,Jumbo bag pears,10,20.8
+2011-05-08,Bill 393,Jumbo bag vintage leaf,10,20.8
+2011-05-08,Bill 394,Jumbo bag pears,1,2.08
+2011-05-08,Bill 394,Jumbo bag vintage leaf,1,2.08
+2011-05-08,Bill 395,Jumbo bag vintage leaf,10,20.8
+2011-05-08,Bill 396,Jumbo bag pears,10,20.8
+2011-05-08,Bill 397,Jumbo bag pears,2,4.16
+2011-05-08,Bill 398,Jumbo bag alphabet,20,41.6
+2011-05-08,Bill 398,Jumbo bag vintage leaf,20,41.6
+2011-05-08,Bill 399,Jumbo bag vintage leaf,10,20.8
+2011-05-09,Bill 400,Jumbo bag alphabet,2,8.26
+2011-05-09,Bill 401,Jumbo bag pears,1,4.13
+2011-05-09,Bill 401,Pantry scrubbing brush,2,6.58
+2011-05-09,Bill 402,Jumbo bag pears,2,4.16
+2011-05-09,Bill 403,Jumbo bag vintage leaf,10,20.8
+2011-05-09,Bill 404,Jumbo bag vintage leaf,5,10.4
+2011-05-09,Bill 405,Jumbo bag alphabet,3,12.39
+2011-05-09,Bill 406,Jumbo bag alphabet,1,4.13
+2011-05-09,Bill 406,Jumbo bag pears,2,8.26
+2011-05-09,Bill 406,Jumbo bag vintage leaf,3,12.39
+2011-05-09,Bill 407,Jumbo bag alphabet,10,20.8
+2011-05-09,Bill 407,Jumbo bag vintage leaf,10,20.8
+2011-05-09,Bill 408,Jumbo bag alphabet,10,20.8
+2011-05-09,Bill 408,Jumbo bag pears,10,20.8
+2011-05-09,Bill 409,Jumbo bag alphabet,2,4.16
+2011-05-09,Bill 410,Jumbo bag alphabet,10,20.8
+2011-05-09,Bill 411,Jumbo bag alphabet,10,20.8
+2011-05-09,Bill 412,Jumbo bag pears,10,20.8
+2011-05-09,Bill 412,Jumbo bag vintage leaf,20,41.6
+2011-05-09,Bill 413,Jumbo bag pears,200,330.0
+2011-05-09,Bill 414,Jumbo bag alphabet,4,8.32
+2011-05-09,Bill 415,Jumbo bag vintage leaf,20,41.6
+2011-05-09,Bill 416,Jumbo bag vintage leaf,10,20.8
+2011-05-09,Bill 417,Jumbo bag vintage leaf,2,4.16
+2011-05-09,Bill 418,Jumbo bag vintage leaf,10,20.8
+2011-05-10,Bill 419,Jumbo bag vintage leaf,10,20.8
+2011-05-10,Bill 419,Regency tea plate green,12,19.8
+2011-05-10,Bill 419,Regency tea plate pink,12,19.8
+2011-05-10,Bill 419,Regency tea plate roses,12,19.8
+2011-05-10,Bill 420,Regency tea plate green,12,19.8
+2011-05-10,Bill 420,Regency tea plate pink,12,19.8
+2011-05-10,Bill 420,Regency tea plate roses,12,19.8
+2011-05-10,Bill 420,Regency teapot roses,3,29.85
+2011-05-10,Bill 421,Regency tea plate green,12,19.8
+2011-05-10,Bill 421,Regency tea plate pink,12,19.8
+2011-05-10,Bill 421,Regency tea plate roses,12,19.8
+2011-05-10,Bill 422,Regency tea plate green,2,3.3
+2011-05-10,Bill 422,Regency tea plate pink,2,3.3
+2011-05-10,Bill 422,Regency tea plate roses,2,3.3
+2011-05-10,Bill 423,Regency tea plate green,12,19.8
+2011-05-10,Bill 424,Jumbo bag pears,4,16.52
+2011-05-10,Bill 425,Jumbo bag alphabet,1,2.08
+2011-05-10,Bill 425,Pantry scrubbing brush,1,1.65
+2011-05-10,Bill 426,Pantry rolling pin,12,45.0
+2011-05-10,Bill 426,Pantry scrubbing brush,48,69.6
+2011-05-10,Bill 426,Regency tea plate green,12,19.8
+2011-05-10,Bill 426,Regency tea plate pink,12,19.8
+2011-05-10,Bill 426,Regency tea plate roses,12,19.8
+2011-05-10,Bill 427,Pantry scrubbing brush,1,3.29
+2011-05-10,Bill 428,Jumbo bag alphabet,2,4.16
+2011-05-10,Bill 429,Jumbo bag pears,10,20.8
+2011-05-10,Bill 429,Jumbo bag vintage leaf,10,20.8
+2011-05-10,Bill 430,Jumbo bag pears,1,2.08
+2011-05-10,Bill 431,Regency tea plate green,12,19.8
+2011-05-10,Bill 431,Regency tea plate pink,12,19.8
+2011-05-10,Bill 431,Regency tea plate roses,12,19.8
+2011-05-10,Bill 431,Regency teapot roses,12,97.8
+2011-05-10,Bill 432,Jumbo bag alphabet,10,19.5
+2011-05-10,Bill 432,Jumbo bag pears,10,19.5
+2011-05-10,Bill 432,Jumbo bag vintage leaf,10,19.5
+2011-05-10,Bill 432,Regency tea plate green,12,19.8
+2011-05-10,Bill 432,Regency tea plate roses,12,19.8
+2011-05-10,Bill 433,Regency tea plate pink,12,19.8
+2011-05-10,Bill 433,Regency tea plate roses,12,19.8
+2011-05-10,Bill 433,Regency teapot roses,10,99.5
+2011-05-10,Bill 434,Regency tea plate green,12,19.8
+2011-05-10,Bill 435,Regency teapot roses,24,195.6
+2011-05-10,Bill 436,Regency teapot roses,2,19.9
+2011-05-10,Bill 437,Jumbo bag alphabet,200,358.0
+2011-05-10,Bill 438,Jumbo bag alphabet,100,179.0
+2011-05-10,Bill 439,Jumbo bag alphabet,4,8.32
+2011-05-10,Bill 440,Jumbo bag alphabet,-200,-358.0
+2011-05-10,Bill 441,Jumbo bag pears,10,20.8
+2011-05-10,Bill 441,Jumbo bag vintage leaf,10,20.8
+2011-05-10,Bill 442,Jumbo bag alphabet,10,20.8
+2011-05-11,Bill 443,Pantry scrubbing brush,6,9.9
+2011-05-11,Bill 444,Jumbo bag alphabet,1,2.08
+2011-05-11,Bill 445,Red metal box top secret,4,33.0
+2011-05-11,Bill 446,Jumbo bag vintage leaf,1,2.08
+2011-05-11,Bill 447,Jumbo bag pears,1,4.13
+2011-05-11,Bill 448,Parisienne sewing box,2,25.0
+2011-05-11,Bill 448,Zinc herb garden container,5,31.25
+2011-05-11,Bill 449,Jumbo bag pears,10,20.8
+2011-05-11,Bill 450,Jumbo bag alphabet,10,19.5
+2011-05-11,Bill 451,Parisienne key cabinet,2,11.5
+2011-05-11,Bill 451,Red metal box top secret,2,16.5
+2011-05-11,Bill 452,Parisienne key cabinet,2,11.5
+2011-05-11,Bill 452,Regency tea plate roses,12,19.8
+2011-05-11,Bill 453,Jumbo bag vintage leaf,10,20.8
+2011-05-11,Bill 453,Regency tea plate green,12,19.8
+2011-05-11,Bill 453,Regency tea plate pink,12,19.8
+2011-05-11,Bill 453,Regency tea plate roses,12,19.8
+2011-05-11,Bill 453,Regency teapot roses,2,19.9
+2011-05-11,Bill 454,Zinc herb garden container,3,18.75
+2011-05-11,Bill 455,Jumbo bag alphabet,10,20.8
+2011-05-11,Bill 456,Regency tea plate green,1,1.65
+2011-05-11,Bill 456,Regency tea plate roses,1,1.65
+2011-05-11,Bill 457,Jumbo bag vintage leaf,10,20.8
+2011-05-11,Bill 458,Jumbo bag alphabet,10,20.8
+2011-05-11,Bill 458,Parisienne curio cabinet,2,15.0
+2011-05-11,Bill 459,Regency tea plate roses,48,69.6
+2011-05-11,Bill 460,Jumbo bag vintage leaf,100,179.0
+2011-05-11,Bill 460,Regency tea plate green,12,19.8
+2011-05-11,Bill 460,Regency tea plate pink,12,19.8
+2011-05-11,Bill 460,Regency tea plate roses,12,19.8
+2011-05-11,Bill 460,Regency teapot roses,12,97.8
+2011-05-11,Bill 461,Jumbo bag alphabet,20,39.0
+2011-05-11,Bill 462,Regency tea plate green,12,19.8
+2011-05-11,Bill 462,Regency tea plate pink,12,19.8
+2011-05-11,Bill 462,Regency tea plate roses,12,19.8
+2011-05-11,Bill 463,Jumbo bag alphabet,10,19.5
+2011-05-11,Bill 463,Regency tea plate pink,12,19.8
+2011-05-11,Bill 464,Zinc herb garden container,6,37.5
+2011-05-11,Bill 465,Parisienne key cabinet,4,23.0
+2011-05-11,Bill 466,Regency tea plate green,12,19.8
+2011-05-11,Bill 466,Regency tea plate pink,12,19.8
+2011-05-11,Bill 466,Regency tea plate roses,12,19.8
+2011-05-11,Bill 467,Regency tea plate green,12,19.8
+2011-05-11,Bill 467,Regency tea plate roses,12,19.8
+2011-05-11,Bill 468,Jumbo bag vintage leaf,100,165.0
+2011-05-11,Bill 468,Regency tea plate green,12,19.8
+2011-05-11,Bill 468,Regency tea plate pink,12,19.8
+2011-05-11,Bill 468,Regency tea plate roses,12,19.8
+2011-05-11,Bill 469,Jumbo bag pears,5,10.4
+2011-05-11,Bill 470,Jumbo bag alphabet,10,19.5
+2011-05-12,Bill 471,Jumbo bag alphabet,1,4.13
+2011-05-12,Bill 471,Parisienne key cabinet,1,12.46
+2011-05-12,Bill 471,Parisienne sewing box,1,24.96
+2011-05-12,Bill 471,Regency tea plate green,2,6.58
+2011-05-12,Bill 471,Regency tea plate pink,2,6.58
+2011-05-12,Bill 471,Regency tea plate roses,2,6.58
+2011-05-12,Bill 471,Regency teapot roses,1,19.96
+2011-05-12,Bill 472,Red metal box top secret,4,33.0
+2011-05-12,Bill 473,Jumbo bag vintage leaf,10,20.8
+2011-05-12,Bill 474,Regency teapot roses,1,9.95
+2011-05-12,Bill 474,Zinc herb garden container,4,25.0
+2011-05-12,Bill 475,Jumbo bag pears,10,20.8
+2011-05-12,Bill 476,Zinc herb garden container,2,12.5
+2011-05-12,Bill 477,Zinc herb garden container,3,18.75
+2011-05-12,Bill 478,Regency teapot roses,2,19.9
+2011-05-12,Bill 479,Jumbo bag pears,2,4.16
+2011-05-12,Bill 480,Pantry rolling pin,6,22.5
+2011-05-12,Bill 481,Parisienne key cabinet,2,11.5
+2011-05-12,Bill 482,Jumbo bag pears,10,20.8
+2011-05-12,Bill 483,Regency tea plate green,12,19.8
+2011-05-12,Bill 483,Regency tea plate pink,12,19.8
+2011-05-12,Bill 483,Regency tea plate roses,12,19.8
+2011-05-12,Bill 484,Jumbo bag pears,100,179.0
+2011-05-12,Bill 484,Regency teapot roses,24,195.6
+2011-05-12,Bill 485,Jumbo bag vintage leaf,10,19.5
+2011-05-12,Bill 485,Regency tea plate roses,6,9.9
+2011-05-12,Bill 486,Jumbo bag alphabet,100,165.0
+2011-05-12,Bill 486,Regency tea plate roses,48,69.6
+2011-05-12,Bill 487,Red metal box top secret,2,16.5
+2011-05-12,Bill 488,Jumbo bag vintage leaf,10,20.8
+2011-05-12,Bill 489,Jumbo bag vintage leaf,10,20.8
+2011-05-12,Bill 490,Jumbo bag vintage leaf,10,20.8
+2011-05-12,Bill 490,Jumbo bag vintage leaf,10,20.8
+2011-05-12,Bill 491,Jumbo bag vintage leaf,10,19.5
+2011-05-12,Bill 492,Parisienne key cabinet,2,11.5
+2011-05-12,Bill 493,Regency tea plate pink,12,19.8
+2011-05-12,Bill 493,Regency teapot roses,4,39.8
+2011-05-12,Bill 494,Jumbo bag alphabet,10,20.8
+2011-05-12,Bill 495,Jumbo bag pears,5,10.4
+2011-05-12,Bill 496,Regency tea plate green,4,6.6
+2011-05-12,Bill 496,Regency tea plate pink,4,6.6
+2011-05-12,Bill 496,Regency tea plate roses,4,6.6
+2011-05-12,Bill 496,Regency teapot roses,2,19.9
+2011-05-12,Bill 497,Jumbo bag alphabet,10,19.5
+2011-05-12,Bill 498,Jumbo bag alphabet,1,2.08
+2011-05-13,Bill 499,Jumbo bag pears,2,8.26
+2011-05-13,Bill 500,Red metal box top secret,2,16.5
+2011-05-13,Bill 501,Jumbo bag alphabet,2,4.16
+2011-05-13,Bill 502,Pantry rolling pin,6,22.5
+2011-05-13,Bill 502,Regency tea plate pink,12,19.8
+2011-05-13,Bill 502,Regency tea plate roses,12,19.8
+2011-05-13,Bill 503,Jumbo bag pears,1,2.08
+2011-05-13,Bill 503,Jumbo bag vintage leaf,1,2.08
+2011-05-13,Bill 504,Regency teapot roses,2,19.9
+2011-05-13,Bill 504,Zinc herb garden container,3,18.75
+2011-05-13,Bill 505,Jumbo bag alphabet,4,8.32
+2011-05-13,Bill 505,Jumbo bag vintage leaf,1,2.08
+2011-05-13,Bill 506,Jumbo bag alphabet,10,19.5
+2011-05-13,Bill 506,Jumbo bag pears,10,19.5
+2011-05-13,Bill 506,Jumbo bag vintage leaf,10,19.5
+2011-05-13,Bill 507,Jumbo bag alphabet,10,20.8
+2011-05-13,Bill 508,Jumbo bag pears,10,19.5
+2011-05-13,Bill 508,Jumbo bag vintage leaf,10,19.5
+2011-05-13,Bill 508,Regency tea plate green,12,19.8
+2011-05-13,Bill 508,Regency tea plate pink,12,19.8
+2011-05-13,Bill 508,Regency tea plate roses,12,19.8
+2011-05-13,Bill 508,Zinc herb garden container,3,18.75
+2011-05-13,Bill 509,Regency tea plate green,48,69.6
+2011-05-13,Bill 509,Regency tea plate pink,48,69.6
+2011-05-13,Bill 509,Regency tea plate roses,48,69.6
+2011-05-13,Bill 509,Regency teapot roses,12,97.8
+2011-05-13,Bill 510,Red metal box top secret,2,16.5
+2011-05-13,Bill 511,Regency tea plate green,12,19.8
+2011-05-13,Bill 511,Regency tea plate pink,12,19.8
+2011-05-13,Bill 511,Regency tea plate roses,12,19.8
+2011-05-13,Bill 512,Parisienne curio cabinet,2,15.0
+2011-05-13,Bill 513,Parisienne curio cabinet,12,79.8
+2011-05-13,Bill 513,Parisienne key cabinet,8,46.0
+2011-05-13,Bill 513,Parisienne sewing box,8,83.2
+2011-05-13,Bill 514,Parisienne curio cabinet,4,30.0
+2011-05-13,Bill 514,Parisienne key cabinet,4,23.0
+2011-05-13,Bill 514,Parisienne sewing box,2,25.0
+2011-05-13,Bill 515,Jumbo bag alphabet,10,20.8
+2011-05-13,Bill 515,Jumbo bag pears,10,20.8
+2011-05-13,Bill 515,Jumbo bag vintage leaf,10,20.8
+2011-05-13,Bill 515,Parisienne sewing box,2,25.0
+2011-05-13,Bill 516,Jumbo bag alphabet,10,19.5
+2011-05-13,Bill 516,Parisienne curio cabinet,1,7.5
+2011-05-13,Bill 517,Parisienne curio cabinet,12,79.8
+2011-05-13,Bill 518,Jumbo bag alphabet,1,2.08
+2011-05-13,Bill 519,Regency tea plate green,48,69.6
+2011-05-13,Bill 519,Regency tea plate roses,48,69.6
+2011-05-13,Bill 519,Regency teapot roses,12,97.8
+2011-05-13,Bill 520,Jumbo bag pears,100,179.0
+2011-05-13,Bill 520,Jumbo bag vintage leaf,100,179.0
+2011-05-13,Bill 521,Jumbo bag vintage leaf,100,179.0
+2011-05-13,Bill 521,Regency tea plate green,12,19.8
+2011-05-13,Bill 521,Regency tea plate pink,12,19.8
+2011-05-13,Bill 521,Regency tea plate roses,12,19.8
+2011-05-13,Bill 522,Regency tea plate green,48,69.6
+2011-05-13,Bill 522,Regency tea plate pink,48,69.6
+2011-05-13,Bill 522,Regency tea plate roses,48,69.6
+2011-05-13,Bill 523,Regency teapot roses,2,19.9
+2011-05-13,Bill 524,Jumbo bag pears,10,20.8
+2011-05-13,Bill 524,Jumbo bag vintage leaf,10,20.8
+2011-05-13,Bill 525,Jumbo bag pears,1,2.08
+2011-05-13,Bill 526,Jumbo bag pears,2,4.16
+2011-05-13,Bill 526,Jumbo bag vintage leaf,2,4.16
+2011-05-13,Bill 527,Jumbo bag vintage leaf,20,41.6
+2011-05-13,Bill 528,Jumbo bag vintage leaf,10,19.5
+2011-05-15,Bill 529,Red metal box top secret,2,16.5
+2011-05-15,Bill 529,Regency tea plate green,6,9.9
+2011-05-15,Bill 529,Regency tea plate pink,6,9.9
+2011-05-15,Bill 529,Regency tea plate roses,6,9.9
+2011-05-15,Bill 529,Regency teapot roses,1,9.95
+2011-05-15,Bill 530,Zinc herb garden container,2,12.5
+2011-05-15,Bill 531,Regency tea plate green,3,4.95
+2011-05-15,Bill 531,Regency tea plate pink,3,4.95
+2011-05-15,Bill 531,Regency tea plate roses,3,4.95
+2011-05-15,Bill 531,Zinc herb garden container,12,64.68
+2011-05-15,Bill 532,Jumbo bag alphabet,6,12.48
+2011-05-15,Bill 532,Jumbo bag pears,3,6.24
+2011-05-15,Bill 532,Jumbo bag vintage leaf,3,6.24
+2011-05-15,Bill 533,Zinc herb garden container,2,12.5
+2011-05-15,Bill 534,Zinc herb garden container,4,25.0
+2011-05-15,Bill 535,Parisienne curio cabinet,2,15.0
+2011-05-15,Bill 536,Jumbo bag alphabet,3,6.24
+2011-05-15,Bill 537,Jumbo bag pears,5,10.4
+2011-05-15,Bill 537,Jumbo bag vintage leaf,5,10.4
+2011-05-16,Bill 538,Jumbo bag alphabet,1,4.13
+2011-05-16,Bill 538,Jumbo bag pears,2,8.26
+2011-05-16,Bill 538,Jumbo bag vintage leaf,1,4.13
+2011-05-16,Bill 538,Regency tea plate green,1,3.29
+2011-05-16,Bill 538,Regency tea plate pink,2,6.58
+2011-05-16,Bill 538,Regency tea plate roses,2,6.58
+2011-05-16,Bill 539,Jumbo bag alphabet,4,16.52
+2011-05-16,Bill 539,Jumbo bag vintage leaf,1,4.13
+2011-05-16,Bill 539,Pantry rolling pin,1,7.46
+2011-05-16,Bill 540,Parisienne key cabinet,8,46.0
+2011-05-16,Bill 541,Jumbo bag alphabet,10,20.8
+2011-05-16,Bill 541,Jumbo bag vintage leaf,10,20.8
+2011-05-16,Bill 542,Jumbo bag alphabet,10,20.8
+2011-05-16,Bill 542,Jumbo bag vintage leaf,10,20.8
+2011-05-16,Bill 543,Jumbo bag alphabet,1,2.08
+2011-05-16,Bill 544,Jumbo bag vintage leaf,1,4.13
+2011-05-16,Bill 544,Regency tea plate green,2,6.58
+2011-05-16,Bill 544,Regency tea plate pink,1,3.29
+2011-05-16,Bill 544,Regency tea plate roses,8,26.32
+2011-05-16,Bill 544,Regency teapot roses,1,19.96
+2011-05-16,Bill 545,Jumbo bag alphabet,10,19.5
+2011-05-16,Bill 545,Jumbo bag pears,10,19.5
+2011-05-16,Bill 545,Jumbo bag vintage leaf,10,19.5
+2011-05-16,Bill 546,Pantry scrubbing brush,12,19.8
+2011-05-16,Bill 546,Parisienne curio cabinet,4,30.0
+2011-05-16,Bill 546,Parisienne key cabinet,4,23.0
+2011-05-16,Bill 546,Parisienne sewing box,4,50.0
+2011-05-16,Bill 547,Regency tea plate roses,12,19.8
+2011-05-16,Bill 547,Regency teapot roses,1,9.95
+2011-05-16,Bill 548,Zinc herb garden container,2,12.5
+2011-05-16,Bill 549,Jumbo bag alphabet,10,20.8
+2011-05-16,Bill 549,Jumbo bag vintage leaf,10,20.8
+2011-05-16,Bill 550,Parisienne key cabinet,4,23.0
+2011-05-16,Bill 551,Jumbo bag pears,10,20.8
+2011-05-16,Bill 551,Red metal box top secret,2,16.5
+2011-05-16,Bill 552,Regency tea plate green,12,19.8
+2011-05-16,Bill 552,Regency tea plate pink,12,19.8
+2011-05-16,Bill 553,Regency tea plate green,12,19.8
+2011-05-16,Bill 553,Regency tea plate pink,12,19.8
+2011-05-16,Bill 554,Regency tea plate green,48,69.6
+2011-05-16,Bill 554,Regency tea plate pink,48,69.6
+2011-05-16,Bill 554,Regency tea plate roses,48,69.6
+2011-05-16,Bill 554,Regency teapot roses,12,97.8
+2011-05-16,Bill 555,Jumbo bag pears,10,20.8
+2011-05-16,Bill 555,Zinc herb garden container,1,6.25
+2011-05-16,Bill 556,Zinc herb garden container,3,18.75
+2011-05-16,Bill 557,Zinc herb garden container,3,18.75
+2011-05-16,Bill 558,Regency tea plate green,12,19.8
+2011-05-16,Bill 558,Regency tea plate pink,12,19.8
+2011-05-16,Bill 558,Regency tea plate roses,12,19.8
+2011-05-16,Bill 558,Regency teapot roses,2,19.9
+2011-05-16,Bill 559,Jumbo bag pears,100,179.0
+2011-05-16,Bill 560,Regency teapot roses,4,39.8
+2011-05-16,Bill 561,Jumbo bag vintage leaf,100,179.0
+2011-05-16,Bill 561,Parisienne sewing box,8,83.2
+2011-05-16,Bill 562,Jumbo bag alphabet,10,20.8
+2011-05-16,Bill 562,Parisienne key cabinet,2,11.5
+2011-05-16,Bill 563,Jumbo bag vintage leaf,10,20.8
+2011-05-16,Bill 564,Jumbo bag alphabet,-1,-2.08
+2011-05-16,Bill 565,Jumbo bag vintage leaf,20,41.6
+2011-05-17,Bill 566,Jumbo bag alphabet,3,12.39
+2011-05-17,Bill 566,Jumbo bag pears,2,8.26
+2011-05-17,Bill 566,Jumbo bag vintage leaf,1,4.13
+2011-05-17,Bill 566,Pantry scrubbing brush,1,3.29
+2011-05-17,Bill 566,Parisienne curio cabinet,1,14.96
+2011-05-17,Bill 566,Parisienne key cabinet,1,12.46
+2011-05-17,Bill 567,Pantry rolling pin,24,81.36
+2011-05-17,Bill 567,Pantry scrubbing brush,48,69.6
+2011-05-17,Bill 567,Regency tea plate green,48,69.6
+2011-05-17,Bill 567,Regency tea plate pink,48,69.6
+2011-05-17,Bill 567,Regency tea plate roses,48,69.6
+2011-05-17,Bill 567,Regency teapot roses,24,195.6
+2011-05-17,Bill 568,Regency teapot roses,2,19.9
+2011-05-17,Bill 569,Zinc herb garden container,3,18.75
+2011-05-17,Bill 570,Pantry scrubbing brush,1,1.65
+2011-05-17,Bill 571,Regency teapot roses,2,19.9
+2011-05-17,Bill 572,Pantry rolling pin,6,22.5
+2011-05-17,Bill 572,Regency teapot roses,4,39.8
+2011-05-17,Bill 573,Jumbo bag pears,2,4.16
+2011-05-17,Bill 573,Jumbo bag vintage leaf,2,4.16
+2011-05-17,Bill 574,Parisienne curio cabinet,2,15.0
+2011-05-17,Bill 574,Parisienne key cabinet,2,11.5
+2011-05-17,Bill 574,Red metal box top secret,2,16.5
+2011-05-17,Bill 574,Regency tea plate green,12,19.8
+2011-05-17,Bill 574,Regency tea plate roses,12,19.8
+2011-05-17,Bill 574,Regency teapot roses,2,19.9
+2011-05-17,Bill 575,Pantry rolling pin,6,22.5
+2011-05-17,Bill 576,Pantry rolling pin,-6,-22.5
+2011-05-17,Bill 577,Jumbo bag pears,10,20.8
+2011-05-17,Bill 577,Jumbo bag vintage leaf,10,20.8
+2011-05-17,Bill 577,Pantry scrubbing brush,12,19.8
+2011-05-17,Bill 578,Jumbo bag alphabet,10,19.5
+2011-05-17,Bill 578,Jumbo bag vintage leaf,20,39.0
+2011-05-17,Bill 578,Pantry scrubbing brush,12,19.8
+2011-05-17,Bill 579,Parisienne curio cabinet,2,15.0
+2011-05-17,Bill 579,Parisienne key cabinet,2,11.5
+2011-05-17,Bill 579,Regency tea plate green,12,19.8
+2011-05-17,Bill 579,Regency tea plate pink,12,19.8
+2011-05-17,Bill 579,Regency tea plate roses,12,19.8
+2011-05-17,Bill 579,Regency teapot roses,2,19.9
+2011-05-17,Bill 580,Parisienne curio cabinet,2,15.0
+2011-05-17,Bill 581,Red metal box top secret,2,16.5
+2011-05-17,Bill 581,Regency tea plate green,12,19.8
+2011-05-17,Bill 581,Regency tea plate pink,12,19.8
+2011-05-17,Bill 581,Regency tea plate roses,12,19.8
+2011-05-17,Bill 581,Regency teapot roses,2,19.9
+2011-05-17,Bill 582,Parisienne key cabinet,2,11.5
+2011-05-17,Bill 582,Regency tea plate roses,12,19.8
+2011-05-17,Bill 582,Regency teapot roses,2,19.9
+2011-05-17,Bill 583,Regency tea plate roses,12,19.8
+2011-05-17,Bill 584,Parisienne key cabinet,2,11.5
+2011-05-17,Bill 584,Red metal box top secret,2,16.5
+2011-05-17,Bill 585,Red metal box top secret,1,8.25
+2011-05-17,Bill 586,Regency tea plate pink,-1,-1.65
+2011-05-17,Bill 587,Jumbo bag alphabet,10,19.5
+2011-05-17,Bill 587,Jumbo bag vintage leaf,10,19.5
+2011-05-17,Bill 587,Jumbo bag vintage leaf,10,19.5
+2011-05-17,Bill 588,Zinc herb garden container,3,18.75
+2011-05-17,Bill 589,Zinc herb garden container,1,6.25
+2011-05-17,Bill 590,Parisienne sewing box,4,50.0
+2011-05-17,Bill 591,Regency tea plate roses,12,19.8
+2011-05-17,Bill 591,Regency teapot roses,2,19.9
+2011-05-17,Bill 592,Parisienne curio cabinet,-3,-19.95
+2011-05-17,Bill 593,Parisienne curio cabinet,-6,-39.9
+2011-05-17,Bill 594,Jumbo bag alphabet,10,20.8
+2011-05-17,Bill 594,Jumbo bag vintage leaf,10,20.8
+2011-05-17,Bill 595,Regency tea plate green,12,19.8
+2011-05-17,Bill 595,Regency tea plate pink,12,19.8
+2011-05-17,Bill 595,Regency tea plate roses,12,19.8
+2011-05-17,Bill 595,Regency teapot roses,4,39.8
+2011-05-17,Bill 596,Regency teapot roses,-2,-16.3
+2011-05-18,Bill 597,Parisienne sewing box,2,25.0
+2011-05-18,Bill 598,Jumbo bag alphabet,10,19.5
+2011-05-18,Bill 598,Jumbo bag vintage leaf,10,19.5
+2011-05-18,Bill 598,Pantry rolling pin,3,11.25
+2011-05-18,Bill 598,Set 3 song bird paper eggs assorted,6,17.7
+2011-05-18,Bill 599,Jumbo bag alphabet,10,19.5
+2011-05-18,Bill 600,Pantry scrubbing brush,1,1.65
+2011-05-18,Bill 601,Jumbo bag vintage leaf,10,20.8
+2011-05-18,Bill 601,Red metal box top secret,2,16.5
+2011-05-18,Bill 602,Parisienne key cabinet,6,34.5
+2011-05-18,Bill 602,Parisienne sewing box,8,83.2
+2011-05-18,Bill 603,Jumbo bag alphabet,10,19.5
+2011-05-18,Bill 604,Jumbo bag alphabet,1,4.13
+2011-05-18,Bill 604,Jumbo bag pears,1,4.13
+2011-05-18,Bill 604,Regency tea plate green,3,9.87
+2011-05-18,Bill 604,Regency tea plate pink,2,6.58
+2011-05-18,Bill 604,Regency tea plate roses,2,6.58
+2011-05-18,Bill 604,Regency teapot roses,3,59.88
+2011-05-18,Bill 605,Regency tea plate green,36,59.4
+2011-05-18,Bill 605,Regency tea plate pink,36,59.4
+2011-05-18,Bill 605,Regency tea plate roses,36,59.4
+2011-05-18,Bill 605,Regency teapot roses,12,97.8
+2011-05-18,Bill 606,Regency tea plate green,12,19.8
+2011-05-18,Bill 607,Parisienne sewing box,1,12.5
+2011-05-18,Bill 607,Regency teapot roses,4,39.8
+2011-05-18,Bill 608,Parisienne curio cabinet,2,15.0
+2011-05-18,Bill 608,Parisienne key cabinet,2,11.5
+2011-05-18,Bill 608,Parisienne sewing box,2,25.0
+2011-05-18,Bill 609,Parisienne curio cabinet,2,15.0
+2011-05-18,Bill 609,Parisienne key cabinet,2,11.5
+2011-05-18,Bill 609,Parisienne sewing box,4,50.0
+2011-05-18,Bill 609,Regency tea plate roses,12,19.8
+2011-05-18,Bill 609,Regency teapot roses,2,19.9
+2011-05-18,Bill 610,Zinc herb garden container,3,18.75
+2011-05-18,Bill 611,Regency tea plate green,48,69.6
+2011-05-18,Bill 611,Regency tea plate pink,48,69.6
+2011-05-18,Bill 611,Regency tea plate roses,48,69.6
+2011-05-18,Bill 612,Zinc herb garden container,1,6.25
+2011-05-18,Bill 613,Regency tea plate green,12,19.8
+2011-05-18,Bill 613,Regency tea plate pink,12,19.8
+2011-05-18,Bill 613,Regency tea plate roses,12,19.8
+2011-05-18,Bill 613,Zinc herb garden container,3,18.75
+2011-05-18,Bill 614,Jumbo bag alphabet,30,58.5
+2011-05-18,Bill 614,Parisienne key cabinet,6,34.5
+2011-05-18,Bill 614,Parisienne sewing box,8,83.2
+2011-05-18,Bill 615,Jumbo bag vintage leaf,10,20.8
+2011-05-18,Bill 615,Regency teapot roses,2,19.9
+2011-05-18,Bill 616,Jumbo bag vintage leaf,10,20.8
+2011-05-18,Bill 617,Regency teapot roses,12,97.8
+2011-05-18,Bill 618,Regency tea plate green,96,139.2
+2011-05-18,Bill 618,Regency tea plate pink,96,139.2
+2011-05-18,Bill 618,Regency tea plate roses,96,139.2
+2011-05-18,Bill 619,Regency tea plate green,24,39.6
+2011-05-18,Bill 619,Regency tea plate pink,24,39.6
+2011-05-18,Bill 619,Regency tea plate roses,24,39.6
+2011-05-18,Bill 619,Regency teapot roses,12,97.8
+2011-05-18,Bill 620,Regency teapot roses,2,19.9
+2011-05-19,Bill 621,Parisienne curio cabinet,2,15.0
+2011-05-19,Bill 621,Parisienne key cabinet,4,23.0
+2011-05-19,Bill 621,Parisienne sewing box,4,50.0
+2011-05-19,Bill 621,Red metal box top secret,2,16.5
+2011-05-19,Bill 621,Zinc herb garden container,3,18.75
+2011-05-19,Bill 622,Regency tea plate green,2,6.58
+2011-05-19,Bill 622,Regency tea plate pink,1,3.29
+2011-05-19,Bill 622,Regency tea plate roses,1,3.29
+2011-05-19,Bill 622,Zinc herb garden container,2,24.92
+2011-05-19,Bill 623,Pantry scrubbing brush,12,19.8
+2011-05-19,Bill 624,Jumbo bag alphabet,20,39.0
+2011-05-19,Bill 625,Regency tea plate green,12,19.8
+2011-05-19,Bill 625,Regency tea plate pink,12,19.8
+2011-05-19,Bill 625,Regency tea plate roses,12,19.8
+2011-05-19,Bill 625,Regency teapot roses,2,19.9
+2011-05-19,Bill 626,Jumbo bag pears,4,8.32
+2011-05-19,Bill 626,Jumbo bag vintage leaf,5,10.4
+2011-05-19,Bill 627,Jumbo bag pears,3,6.24
+2011-05-19,Bill 627,Jumbo bag vintage leaf,3,6.24
+2011-05-19,Bill 627,Zinc herb garden container,4,25.0
+2011-05-19,Bill 628,Jumbo bag alphabet,20,41.6
+2011-05-19,Bill 628,Jumbo bag vintage leaf,20,41.6
+2011-05-19,Bill 629,Jumbo bag alphabet,1,2.08
+2011-05-19,Bill 630,Jumbo bag vintage leaf,10,20.8
+2011-05-19,Bill 631,Jumbo bag alphabet,10,20.8
+2011-05-19,Bill 631,Jumbo bag pears,10,20.8
+2011-05-19,Bill 631,Jumbo bag vintage leaf,10,20.8
+2011-05-19,Bill 631,Regency teapot roses,2,19.9
+2011-05-19,Bill 632,Parisienne key cabinet,2,11.5
+2011-05-19,Bill 632,Regency tea plate green,12,19.8
+2011-05-19,Bill 632,Regency tea plate pink,12,19.8
+2011-05-19,Bill 632,Regency tea plate roses,12,19.8
+2011-05-19,Bill 632,Regency teapot roses,8,79.6
+2011-05-19,Bill 633,Regency tea plate green,12,19.8
+2011-05-19,Bill 633,Regency tea plate roses,12,19.8
+2011-05-19,Bill 633,Regency teapot roses,12,97.8
+2011-05-19,Bill 634,Parisienne curio cabinet,2,15.0
+2011-05-19,Bill 634,Parisienne key cabinet,2,11.5
+2011-05-19,Bill 634,Parisienne sewing box,2,25.0
+2011-05-19,Bill 634,Zinc herb garden container,2,12.5
+2011-05-19,Bill 635,Parisienne curio cabinet,2,15.0
+2011-05-19,Bill 635,Parisienne key cabinet,2,11.5
+2011-05-19,Bill 636,Regency tea plate green,12,19.8
+2011-05-19,Bill 636,Regency tea plate pink,12,19.8
+2011-05-19,Bill 636,Regency tea plate roses,12,19.8
+2011-05-19,Bill 637,Parisienne key cabinet,1,12.46
+2011-05-19,Bill 638,Parisienne sewing box,1,12.5
+2011-05-19,Bill 639,Parisienne curio cabinet,2,15.0
+2011-05-19,Bill 640,Parisienne curio cabinet,2,15.0
+2011-05-19,Bill 641,Parisienne curio cabinet,-1,-7.5
+2011-05-19,Bill 642,Jumbo bag alphabet,10,19.5
+2011-05-19,Bill 643,Jumbo bag alphabet,20,39.0
+2011-05-19,Bill 643,Jumbo bag vintage leaf,20,39.0
+2011-05-19,Bill 643,Regency tea plate green,12,19.8
+2011-05-19,Bill 643,Regency tea plate pink,12,19.8
+2011-05-19,Bill 643,Regency tea plate roses,12,19.8
+2011-05-19,Bill 643,Regency teapot roses,4,39.8
+2011-05-19,Bill 644,Jumbo bag vintage leaf,10,19.5
+2011-05-19,Bill 644,Regency tea plate green,12,19.8
+2011-05-19,Bill 644,Regency tea plate pink,12,19.8
+2011-05-19,Bill 644,Regency tea plate roses,12,19.8
+2011-05-19,Bill 645,Regency teapot roses,2,19.9
+2011-05-19,Bill 646,Jumbo bag alphabet,10,20.8
+2011-05-19,Bill 646,Jumbo bag pears,10,20.8
+2011-05-19,Bill 646,Jumbo bag vintage leaf,10,20.8
+2011-05-19,Bill 647,Jumbo bag pears,30,62.4
+2011-05-19,Bill 647,Jumbo bag vintage leaf,20,41.6
+2011-05-19,Bill 648,Jumbo bag vintage leaf,20,41.6
+2011-05-20,Bill 649,Regency teapot roses,2,19.9
+2011-05-20,Bill 650,Parisienne curio cabinet,1,14.96
+2011-05-20,Bill 650,Parisienne key cabinet,1,12.46
+2011-05-20,Bill 651,Jumbo bag alphabet,10,20.8
+2011-05-20,Bill 652,Regency tea plate green,12,19.8
+2011-05-20,Bill 652,Regency tea plate pink,12,19.8
+2011-05-20,Bill 652,Regency tea plate roses,12,19.8
+2011-05-20,Bill 652,Regency teapot roses,2,19.9
+2011-05-20,Bill 653,Jumbo bag alphabet,4,8.32
+2011-05-20,Bill 653,Jumbo bag pears,2,4.16
+2011-05-20,Bill 654,Jumbo bag alphabet,10,20.8
+2011-05-20,Bill 655,Parisienne sewing box,8,83.2
+2011-05-20,Bill 655,Regency tea plate roses,12,19.8
+2011-05-20,Bill 656,Parisienne curio cabinet,2,15.0
+2011-05-20,Bill 656,Red metal box top secret,2,16.5
+2011-05-20,Bill 657,Regency tea plate green,12,19.8
+2011-05-20,Bill 657,Regency tea plate pink,12,19.8
+2011-05-20,Bill 657,Regency tea plate roses,12,19.8
+2011-05-20,Bill 657,Regency teapot roses,2,19.9
+2011-05-20,Bill 658,Parisienne key cabinet,2,11.5
+2011-05-20,Bill 659,Regency tea plate green,12,19.8
+2011-05-20,Bill 659,Regency tea plate pink,12,19.8
+2011-05-20,Bill 659,Regency teapot roses,2,19.9
+2011-05-20,Bill 660,Jumbo bag vintage leaf,20,41.6
+2011-05-20,Bill 660,Parisienne curio cabinet,2,15.0
+2011-05-20,Bill 660,Parisienne key cabinet,4,23.0
+2011-05-20,Bill 660,Parisienne sewing box,1,12.5
+2011-05-20,Bill 660,Regency tea plate roses,12,19.8
+2011-05-20,Bill 660,Regency teapot roses,2,19.9
+2011-05-20,Bill 661,Parisienne curio cabinet,2,15.0
+2011-05-20,Bill 661,Parisienne key cabinet,2,11.5
+2011-05-20,Bill 662,Regency tea plate green,12,19.8
+2011-05-20,Bill 662,Regency tea plate pink,12,19.8
+2011-05-20,Bill 662,Regency tea plate roses,12,19.8
+2011-05-20,Bill 663,Jumbo bag vintage leaf,10,20.8
+2011-05-20,Bill 663,Regency tea plate green,12,19.8
+2011-05-20,Bill 663,Regency tea plate pink,12,19.8
+2011-05-20,Bill 663,Regency tea plate roses,12,19.8
+2011-05-20,Bill 663,Regency teapot roses,2,19.9
+2011-05-20,Bill 664,Regency tea plate green,48,69.6
+2011-05-20,Bill 664,Regency tea plate pink,48,69.6
+2011-05-20,Bill 664,Regency tea plate roses,48,69.6
+2011-05-20,Bill 665,Regency tea plate green,48,69.6
+2011-05-20,Bill 665,Regency tea plate pink,48,69.6
+2011-05-20,Bill 665,Regency tea plate roses,48,69.6
+2011-05-20,Bill 666,Regency tea plate green,48,69.6
+2011-05-20,Bill 666,Regency tea plate pink,48,69.6
+2011-05-20,Bill 666,Regency tea plate roses,48,69.6
+2011-05-20,Bill 667,Jumbo bag alphabet,10,20.8
+2011-05-20,Bill 667,Jumbo bag pears,10,20.8
+2011-05-20,Bill 667,Jumbo bag vintage leaf,10,20.8
+2011-05-20,Bill 668,Jumbo bag pears,100,165.0
+2011-05-20,Bill 668,Jumbo bag vintage leaf,200,330.0
+2011-05-20,Bill 669,Jumbo bag alphabet,3,6.24
+2011-05-20,Bill 669,Jumbo bag vintage leaf,3,6.24
+2011-05-20,Bill 670,Jumbo bag vintage leaf,10,19.5
+2011-05-20,Bill 671,Jumbo bag vintage leaf,10,19.5
+2011-05-22,Bill 672,Jumbo bag pears,1,2.08
+2011-05-22,Bill 672,Jumbo bag vintage leaf,2,4.16
+2011-05-22,Bill 672,Pantry scrubbing brush,1,1.65
+2011-05-22,Bill 673,Pantry rolling pin,2,7.5
+2011-05-22,Bill 673,Pantry scrubbing brush,2,3.3
+2011-05-22,Bill 673,Parisienne curio cabinet,2,15.0
+2011-05-22,Bill 673,Regency tea plate green,2,3.3
+2011-05-22,Bill 673,Regency tea plate pink,2,3.3
+2011-05-22,Bill 673,Regency tea plate roses,2,3.3
+2011-05-22,Bill 673,Regency teapot roses,1,9.95
+2011-05-22,Bill 674,Regency teapot roses,2,19.9
+2011-05-22,Bill 675,Jumbo bag pears,10,20.8
+2011-05-22,Bill 675,Parisienne curio cabinet,4,30.0
+2011-05-22,Bill 676,Parisienne sewing box,1,12.5
+2011-05-22,Bill 677,Jumbo bag pears,3,6.24
+2011-05-22,Bill 677,Jumbo bag vintage leaf,3,6.24
+2011-05-22,Bill 678,Zinc herb garden container,1,6.25
+2011-05-22,Bill 679,Jumbo bag alphabet,10,19.5
+2011-05-22,Bill 680,Regency teapot roses,2,19.9
+2011-05-22,Bill 681,Zinc herb garden container,12,64.68
+2011-05-22,Bill 682,Jumbo bag pears,10,20.8
+2011-05-22,Bill 682,Jumbo bag vintage leaf,10,20.8
+2011-05-22,Bill 683,Jumbo bag alphabet,10,20.8
+2011-05-22,Bill 684,Regency tea plate pink,12,19.8
+2011-05-22,Bill 685,Zinc herb garden container,4,25.0
+2011-05-22,Bill 686,Parisienne key cabinet,2,11.5
+2011-05-22,Bill 687,Jumbo bag alphabet,40,83.2
+2011-05-22,Bill 688,Regency tea plate roses,12,19.8
+2011-05-22,Bill 689,Regency teapot roses,2,19.9
+2011-05-22,Bill 690,Jumbo bag alphabet,20,39.0
+2011-05-22,Bill 690,Jumbo bag vintage leaf,10,19.5
+2011-05-23,Bill 691,Jumbo bag alphabet,3,12.39
+2011-05-23,Bill 691,Jumbo bag pears,5,20.65
+2011-05-23,Bill 691,Jumbo bag vintage leaf,5,20.65
+2011-05-23,Bill 691,Parisienne curio cabinet,1,14.96
+2011-05-23,Bill 691,Regency teapot roses,1,19.96
+2011-05-23,Bill 692,Regency tea plate green,12,19.8
+2011-05-23,Bill 693,Jumbo bag vintage leaf,10,20.8
+2011-05-23,Bill 693,Parisienne curio cabinet,2,15.0
+2011-05-23,Bill 693,Parisienne sewing box,1,12.5
+2011-05-23,Bill 694,Set 3 song bird paper eggs assorted,-3,-8.85
+2011-05-23,Bill 695,Pantry scrubbing brush,1,1.65
+2011-05-23,Bill 695,Zinc herb garden container,2,12.5
+2011-05-23,Bill 696,Pantry scrubbing brush,1,1.65
+2011-05-23,Bill 696,Zinc herb garden container,6,37.5
+2011-05-23,Bill 697,Zinc herb garden container,2,12.5
+2011-05-23,Bill 698,Jumbo bag alphabet,3,6.24
+2011-05-23,Bill 699,Jumbo bag alphabet,10,19.5
+2011-05-23,Bill 700,Regency tea plate roses,12,19.8
+2011-05-23,Bill 700,Regency teapot roses,2,19.9
+2011-05-23,Bill 701,Parisienne curio cabinet,2,15.0
+2011-05-23,Bill 701,Parisienne key cabinet,2,11.5
+2011-05-23,Bill 701,Parisienne sewing box,1,12.5
+2011-05-23,Bill 702,Red metal box top secret,4,33.0
+2011-05-23,Bill 703,Zinc herb garden container,3,18.75
+2011-05-23,Bill 704,Zinc herb garden container,1,6.25
+2011-05-23,Bill 705,Parisienne sewing box,-1,-12.5
+2011-05-23,Bill 705,Regency teapot roses,-1,-9.95
+2011-05-23,Bill 706,Regency tea plate green,12,19.8
+2011-05-23,Bill 706,Regency tea plate pink,12,19.8
+2011-05-23,Bill 706,Regency tea plate roses,12,19.8
+2011-05-23,Bill 706,Regency teapot roses,5,49.75
+2011-05-23,Bill 707,Regency tea plate roses,12,19.8
+2011-05-23,Bill 707,Regency teapot roses,1,9.95
+2011-05-23,Bill 708,Regency tea plate green,12,19.8
+2011-05-23,Bill 708,Regency tea plate pink,12,19.8
+2011-05-23,Bill 708,Regency tea plate roses,12,19.8
+2011-05-23,Bill 709,Regency tea plate roses,-1,-1.65
+2011-05-23,Bill 710,Jumbo bag pears,1,2.08
+2011-05-23,Bill 711,Jumbo bag alphabet,10,20.8
+2011-05-23,Bill 712,Jumbo bag alphabet,1,2.08
+2011-05-23,Bill 712,Jumbo bag vintage leaf,1,2.08
+2011-05-24,Bill 713,Parisienne key cabinet,2,11.5
+2011-05-24,Bill 714,Jumbo bag alphabet,1,2.08
+2011-05-24,Bill 714,Jumbo bag alphabet,4,8.32
+2011-05-24,Bill 714,Jumbo bag pears,2,4.16
+2011-05-24,Bill 714,Jumbo bag vintage leaf,1,2.08
+2011-05-24,Bill 714,Pantry rolling pin,1,3.75
+2011-05-24,Bill 714,Pantry scrubbing brush,1,1.65
+2011-05-24,Bill 715,Zinc herb garden container,3,18.75
+2011-05-24,Bill 716,Jumbo bag alphabet,2,8.26
+2011-05-24,Bill 716,Jumbo bag pears,9,37.17
+2011-05-24,Bill 716,Jumbo bag vintage leaf,3,12.39
+2011-05-24,Bill 716,Pantry rolling pin,1,7.46
+2011-05-24,Bill 716,Parisienne curio cabinet,1,14.96
+2011-05-24,Bill 716,Regency tea plate green,6,19.74
+2011-05-24,Bill 716,Regency tea plate pink,2,6.58
+2011-05-24,Bill 716,Regency tea plate roses,1,3.29
+2011-05-24,Bill 716,Regency teapot roses,1,19.96
+2011-05-24,Bill 717,Jumbo bag alphabet,3,12.39
+2011-05-24,Bill 717,Parisienne curio cabinet,3,22.5
+2011-05-24,Bill 717,Regency tea plate green,1,3.29
+2011-05-24,Bill 717,Regency tea plate pink,3,9.87
+2011-05-24,Bill 717,Regency tea plate roses,2,6.58
+2011-05-24,Bill 718,Jumbo bag pears,10,20.8
+2011-05-24,Bill 719,Regency teapot roses,2,19.9
+2011-05-24,Bill 720,Pantry rolling pin,6,22.5
+2011-05-24,Bill 720,Pantry scrubbing brush,12,19.8
+2011-05-24,Bill 721,Parisienne key cabinet,2,11.5
+2011-05-24,Bill 722,Jumbo bag alphabet,1,4.13
+2011-05-24,Bill 722,Parisienne key cabinet,1,12.46
+2011-05-24,Bill 723,Jumbo bag alphabet,20,41.6
+2011-05-24,Bill 723,Jumbo bag pears,10,20.8
+2011-05-24,Bill 724,Regency teapot roses,2,19.9
+2011-05-24,Bill 725,Regency tea plate green,12,19.8
+2011-05-24,Bill 725,Regency tea plate roses,12,19.8
+2011-05-24,Bill 726,Zinc herb garden container,1,6.25
+2011-05-24,Bill 727,Parisienne curio cabinet,2,15.0
+2011-05-24,Bill 727,Parisienne key cabinet,2,11.5
+2011-05-24,Bill 727,Regency tea plate roses,12,19.8
+2011-05-24,Bill 728,Jumbo bag alphabet,1,2.08
+2011-05-24,Bill 729,Parisienne key cabinet,-2,-11.5
+2011-05-24,Bill 729,Parisienne sewing box,-1,-12.5
+2011-05-24,Bill 730,Parisienne key cabinet,-4,-23.0
+2011-05-24,Bill 731,Parisienne sewing box,-1,-12.5
+2011-05-24,Bill 732,Jumbo bag alphabet,-1,-2.08
+2011-05-24,Bill 733,Jumbo bag alphabet,30,62.4
+2011-05-24,Bill 733,Jumbo bag vintage leaf,30,62.4
+2011-05-24,Bill 734,Jumbo bag alphabet,10,20.8
+2011-05-24,Bill 734,Jumbo bag vintage leaf,10,20.8
+2011-05-25,Bill 735,Pantry scrubbing brush,12,19.8
+2011-05-25,Bill 736,Parisienne key cabinet,2,11.5
+2011-05-25,Bill 737,Pantry scrubbing brush,1,1.65
+2011-05-25,Bill 738,Jumbo bag alphabet,10,20.8
+2011-05-25,Bill 738,Jumbo bag vintage leaf,10,20.8
+2011-05-25,Bill 739,Parisienne curio cabinet,2,15.0
+2011-05-25,Bill 739,Red metal box top secret,2,16.5
+2011-05-25,Bill 739,Regency tea plate pink,12,19.8
+2011-05-25,Bill 739,Regency teapot roses,2,19.9
+2011-05-25,Bill 740,Jumbo bag alphabet,1,4.13
+2011-05-25,Bill 740,Jumbo bag pears,9,37.17
+2011-05-25,Bill 740,Jumbo bag vintage leaf,4,16.52
+2011-05-25,Bill 740,Parisienne curio cabinet,2,15.0
+2011-05-25,Bill 740,Parisienne sewing box,2,25.0
+2011-05-25,Bill 740,Regency tea plate green,9,29.61
+2011-05-25,Bill 740,Regency tea plate pink,5,16.45
+2011-05-25,Bill 740,Regency tea plate roses,5,16.45
+2011-05-25,Bill 740,Regency teapot roses,1,19.96
+2011-05-25,Bill 740,Regency teapot roses,2,19.9
+2011-05-25,Bill 741,Jumbo bag pears,1,2.08
+2011-05-25,Bill 741,Jumbo bag vintage leaf,1,2.08
+2011-05-25,Bill 741,Jumbo bag vintage leaf,2,4.16
+2011-05-25,Bill 742,Regency tea plate green,12,19.8
+2011-05-25,Bill 742,Regency tea plate pink,12,19.8
+2011-05-25,Bill 742,Regency tea plate roses,18,29.7
+2011-05-25,Bill 743,Parisienne curio cabinet,2,15.0
+2011-05-25,Bill 743,Regency tea plate green,12,19.8
+2011-05-25,Bill 743,Regency tea plate pink,12,19.8
+2011-05-25,Bill 743,Regency tea plate roses,12,19.8
+2011-05-25,Bill 743,Regency teapot roses,2,19.9
+2011-05-25,Bill 744,Parisienne sewing box,2,25.0
+2011-05-25,Bill 744,Regency teapot roses,1,9.95
+2011-05-25,Bill 745,Jumbo bag pears,10,20.8
+2011-05-25,Bill 746,Regency tea plate green,1,1.65
+2011-05-25,Bill 746,Regency tea plate pink,1,1.65
+2011-05-25,Bill 746,Regency tea plate roses,1,1.65
+2011-05-25,Bill 747,Jumbo bag alphabet,10,20.8
+2011-05-25,Bill 747,Jumbo bag pears,10,20.8
+2011-05-25,Bill 748,Parisienne key cabinet,2,11.5
+2011-05-25,Bill 749,Zinc herb garden container,3,18.75
+2011-05-25,Bill 750,Zinc herb garden container,4,25.0
+2011-05-25,Bill 751,Regency tea plate green,48,69.6
+2011-05-25,Bill 751,Regency tea plate pink,48,69.6
+2011-05-25,Bill 751,Regency tea plate roses,48,69.6
+2011-05-25,Bill 751,Regency teapot roses,12,97.8
+2011-05-25,Bill 752,Parisienne key cabinet,1,5.75
+2011-05-25,Bill 752,Regency tea plate roses,2,3.3
+2011-05-25,Bill 753,Parisienne key cabinet,-4,-23.0
+2011-05-25,Bill 754,Parisienne sewing box,-1,-12.5
+2011-05-25,Bill 755,Regency tea plate roses,12,19.8
+2011-05-25,Bill 755,Regency teapot roses,2,19.9
+2011-05-25,Bill 756,Regency tea plate green,12,19.8
+2011-05-25,Bill 756,Regency tea plate roses,12,19.8
+2011-05-25,Bill 756,Regency teapot roses,2,19.9
+2011-05-25,Bill 757,Jumbo bag alphabet,10,20.8
+2011-05-25,Bill 757,Jumbo bag vintage leaf,10,20.8
+2011-05-25,Bill 758,Jumbo bag alphabet,10,20.8
+2011-05-25,Bill 758,Jumbo bag vintage leaf,10,20.8
+2011-05-25,Bill 759,Jumbo bag pears,200,358.0
+2011-05-25,Bill 759,Jumbo bag vintage leaf,200,358.0
+2011-05-26,Bill 760,Parisienne key cabinet,2,11.5
+2011-05-26,Bill 761,Parisienne curio cabinet,2,15.0
+2011-05-26,Bill 761,Parisienne key cabinet,2,11.5
+2011-05-26,Bill 761,Parisienne sewing box,2,25.0
+2011-05-26,Bill 762,Regency tea plate green,2,3.3
+2011-05-26,Bill 762,Regency tea plate pink,2,3.3
+2011-05-26,Bill 762,Regency tea plate roses,2,3.3
+2011-05-26,Bill 763,Jumbo bag pears,4,8.32
+2011-05-26,Bill 763,Jumbo bag vintage leaf,3,6.24
+2011-05-26,Bill 764,Jumbo bag alphabet,1,2.08
+2011-05-26,Bill 764,Jumbo bag pears,2,4.16
+2011-05-26,Bill 765,Parisienne key cabinet,2,11.5
+2011-05-26,Bill 765,Red metal box top secret,2,16.5
+2011-05-26,Bill 765,Regency tea plate roses,12,19.8
+2011-05-26,Bill 765,Regency teapot roses,2,19.9
+2011-05-26,Bill 766,Parisienne key cabinet,16,79.2
+2011-05-26,Bill 766,Red metal box top secret,16,120.0
+2011-05-26,Bill 767,Red metal box top secret,2,16.5
+2011-05-26,Bill 767,Regency tea plate green,12,19.8
+2011-05-26,Bill 767,Regency tea plate pink,12,19.8
+2011-05-26,Bill 767,Regency tea plate roses,12,19.8
+2011-05-26,Bill 767,Regency teapot roses,2,19.9
+2011-05-26,Bill 768,Jumbo bag alphabet,10,20.8
+2011-05-26,Bill 768,Jumbo bag pears,20,41.6
+2011-05-26,Bill 768,Jumbo bag vintage leaf,10,20.8
+2011-05-26,Bill 769,Zinc herb garden container,2,12.5
+2011-05-26,Bill 770,Regency tea plate green,12,19.8
+2011-05-26,Bill 770,Regency tea plate pink,12,19.8
+2011-05-26,Bill 770,Regency tea plate roses,12,19.8
+2011-05-26,Bill 770,Regency teapot roses,4,39.8
+2011-05-26,Bill 771,Parisienne key cabinet,2,11.5
+2011-05-26,Bill 772,Parisienne key cabinet,4,23.0
+2011-05-26,Bill 772,Regency tea plate green,48,69.6
+2011-05-26,Bill 772,Regency tea plate pink,48,69.6
+2011-05-26,Bill 772,Regency tea plate roses,48,69.6
+2011-05-26,Bill 773,Parisienne sewing box,1,12.5
+2011-05-26,Bill 774,Parisienne curio cabinet,1,14.96
+2011-05-26,Bill 775,Jumbo bag pears,10,19.5
+2011-05-26,Bill 775,Jumbo bag vintage leaf,10,19.5
+2011-05-26,Bill 776,Regency tea plate green,12,19.8
+2011-05-26,Bill 776,Regency tea plate pink,12,19.8
+2011-05-26,Bill 776,Regency tea plate roses,12,19.8
+2011-05-26,Bill 776,Regency teapot roses,2,19.9
+2011-05-26,Bill 777,Jumbo bag vintage leaf,10,20.8
+2011-05-26,Bill 778,Jumbo bag alphabet,200,358.0
+2011-05-27,Bill 779,Zinc herb garden container,3,18.75
+2011-05-27,Bill 780,Pantry scrubbing brush,12,19.8
+2011-05-27,Bill 780,Set 3 song bird paper eggs assorted,6,17.7
+2011-05-27,Bill 781,Pantry rolling pin,6,22.5
+2011-05-27,Bill 782,Pantry scrubbing brush,12,19.8
+2011-05-27,Bill 783,Regency tea plate roses,12,19.8
+2011-05-27,Bill 783,Regency teapot roses,2,19.9
+2011-05-27,Bill 784,Jumbo bag alphabet,10,20.8
+2011-05-27,Bill 784,Jumbo bag pears,20,41.6
+2011-05-27,Bill 785,Regency tea plate green,12,19.8
+2011-05-27,Bill 785,Regency tea plate pink,12,19.8
+2011-05-27,Bill 785,Regency tea plate roses,12,19.8
+2011-05-27,Bill 785,Regency teapot roses,12,97.8
+2011-05-27,Bill 786,Parisienne curio cabinet,2,15.0
+2011-05-27,Bill 787,Red metal box top secret,2,16.5
+2011-05-27,Bill 788,Regency tea plate green,12,19.8
+2011-05-27,Bill 788,Regency tea plate pink,12,19.8
+2011-05-27,Bill 788,Regency tea plate roses,12,19.8
+2011-05-27,Bill 789,Zinc herb garden container,1,6.25
+2011-05-27,Bill 790,Jumbo bag alphabet,10,19.5
+2011-05-27,Bill 790,Jumbo bag pears,10,19.5
+2011-05-27,Bill 790,Zinc herb garden container,3,18.75
+2011-05-27,Bill 791,Zinc herb garden container,8,50.0
+2011-05-27,Bill 792,Zinc herb garden container,-4,-25.0
+2011-05-27,Bill 793,Jumbo bag pears,10,20.8
+2011-05-27,Bill 793,Jumbo bag vintage leaf,10,20.8
+2011-05-27,Bill 793,Regency teapot roses,2,19.9
+2011-05-27,Bill 794,Jumbo bag pears,1,2.08
+2011-05-27,Bill 795,Jumbo bag alphabet,10,20.8
+2011-05-29,Bill 796,Jumbo bag alphabet,2,4.16
+2011-05-29,Bill 797,Parisienne curio cabinet,2,15.0
+2011-05-29,Bill 797,Parisienne key cabinet,1,5.75
+2011-05-29,Bill 798,Jumbo bag vintage leaf,10,20.8
+2011-05-29,Bill 799,Zinc herb garden container,3,18.75
+2011-05-29,Bill 800,Regency tea plate green,48,69.6
+2011-05-29,Bill 800,Regency tea plate pink,48,69.6
+2011-05-29,Bill 800,Regency tea plate roses,48,69.6
+2011-05-29,Bill 800,Regency teapot roses,24,195.6
+2011-05-29,Bill 801,Regency tea plate roses,12,19.8
+2011-05-31,Bill 802,Jumbo bag alphabet,1,4.13
+2011-05-31,Bill 803,Jumbo bag pears,2,8.26
+2011-05-31,Bill 803,Parisienne key cabinet,2,24.92
+2011-05-31,Bill 803,Regency tea plate green,4,13.16
+2011-05-31,Bill 803,Regency tea plate pink,3,9.87
+2011-05-31,Bill 803,Regency tea plate roses,3,9.87
+2011-05-31,Bill 803,Regency teapot roses,1,19.96
+2011-05-31,Bill 804,Pantry rolling pin,6,22.5
+2011-05-31,Bill 804,Parisienne curio cabinet,2,15.0
+2011-05-31,Bill 805,Jumbo bag pears,10,20.8
+2011-05-31,Bill 805,Jumbo bag vintage leaf,10,20.8
+2011-05-31,Bill 805,Parisienne curio cabinet,2,15.0
+2011-05-31,Bill 806,Jumbo bag vintage leaf,10,20.8
+2011-05-31,Bill 806,Regency teapot roses,2,19.9
+2011-05-31,Bill 807,Zinc herb garden container,1,6.25
+2011-05-31,Bill 808,Zinc herb garden container,2,12.5
+2011-05-31,Bill 809,Jumbo bag alphabet,10,20.8
+2011-05-31,Bill 810,Red metal box top secret,4,33.0
+2011-05-31,Bill 811,Red metal box top secret,4,33.0
+2011-05-31,Bill 812,Regency tea plate green,12,19.8
+2011-05-31,Bill 812,Regency tea plate pink,12,19.8
+2011-05-31,Bill 812,Regency tea plate roses,12,19.8
+2011-05-31,Bill 813,Zinc herb garden container,3,18.75
+2011-05-31,Bill 814,Parisienne curio cabinet,4,30.0
+2011-05-31,Bill 815,Parisienne curio cabinet,-1,-7.5
+2011-05-31,Bill 816,Regency teapot roses,2,19.9
+2011-05-31,Bill 817,Regency teapot roses,4,39.8
+2011-05-31,Bill 818,Jumbo bag alphabet,10,20.8
+2011-05-31,Bill 819,Jumbo bag alphabet,10,20.8
+2011-05-31,Bill 820,Jumbo bag pears,3,6.24
+2011-05-31,Bill 820,Jumbo bag vintage leaf,2,4.16
+2011-05-31,Bill 821,Jumbo bag alphabet,10,20.8
+2011-05-31,Bill 821,Jumbo bag pears,10,20.8
