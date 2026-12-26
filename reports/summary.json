@@ -1,0 +1,445 @@
+{
+ "products": 970,
+ "launches": 654,
+ "picked": 218,
+ "quarters": {
+  "2010 Q1": 132,
+  "2010 Q2": 75,
+  "2010 Q3": 150,
+  "2010 Q4": 116,
+  "2011 Q1": 58,
+  "2011 Q2": 123
+ },
+ "chance": 0.3333,
+ "best_third_holds": 0.7295,
+ "weeks": [
+  1,
+  2,
+  3,
+  4,
+  6,
+  8
+ ],
+ "rules": {
+  "sales": {
+   "1": 0.6284,
+   "2": 0.6422,
+   "3": 0.6651,
+   "4": 0.6881,
+   "6": 0.7018,
+   "8": 0.711
+  },
+  "orders": {
+   "1": 0.6055,
+   "2": 0.656,
+   "3": 0.6651,
+   "4": 0.6743,
+   "6": 0.6606,
+   "8": 0.6606
+  },
+  "pieces": {
+   "1": 0.4312,
+   "2": 0.4312,
+   "3": 0.4633,
+   "4": 0.4541,
+   "6": 0.4633,
+   "8": 0.4817
+  }
+ },
+ "names": {
+  "sales": "Money taken",
+  "orders": "Orders",
+  "pieces": "Pieces sold"
+ },
+ "ranges": {
+  "sales1": [
+   0.564,
+   0.67
+  ],
+  "sales8": [
+   0.656,
+   0.752
+  ],
+  "orders1": [
+   0.546,
+   0.656
+  ],
+  "orders8": [
+   0.615,
+   0.729
+  ],
+  "pieces1": [
+   0.372,
+   0.486
+  ],
+  "pieces8": [
+   0.431,
+   0.541
+  ],
+  "money_over_pieces": [
+   0.124,
+   0.257
+  ],
+  "last_over_first": [
+   0.037,
+   0.133
+  ]
+ },
+ "stopping": {
+  "stopped": 218,
+  "winners_lost": 21,
+  "share": 0.0963
+ },
+ "other_minimums": {
+  "1": {
+   "sales": 0.6563,
+   "orders": 0.6254,
+   "pieces": 0.5139
+  },
+  "5": {
+   "sales": 0.6333,
+   "orders": 0.5944,
+   "pieces": 0.4222
+  }
+ },
+ "batches": [
+  {
+   "quarter": "2010 Q3",
+   "items": [
+    {
+     "name": "Large red babushka notebook",
+     "sales": 181,
+     "pieces": 165,
+     "later": 1411,
+     "best": false
+    },
+    {
+     "name": "Musical zinc heart decoration",
+     "sales": 105,
+     "pieces": 134,
+     "later": 1314,
+     "best": false
+    },
+    {
+     "name": "Small purple babushka notebook",
+     "sales": 42,
+     "pieces": 47,
+     "later": 1289,
+     "best": false
+    },
+    {
+     "name": "Soap dish brocante",
+     "sales": 86,
+     "pieces": 29,
+     "later": 1271,
+     "best": false
+    },
+    {
+     "name": "Card holder gingham heart",
+     "sales": 283,
+     "pieces": 128,
+     "later": 3403,
+     "best": true
+    },
+    {
+     "name": "Hot water bottle i am so poorly",
+     "sales": 191,
+     "pieces": 40,
+     "later": 8715,
+     "best": true
+    },
+    {
+     "name": "Pack 3 boxes christmas pannetone",
+     "sales": 812,
+     "pieces": 456,
+     "later": 2672,
+     "best": true
+    },
+    {
+     "name": "Funky diva pen",
+     "sales": 411,
+     "pieces": 482,
+     "later": 1780,
+     "best": false
+    },
+    {
+     "name": "Wicker wreath small",
+     "sales": 28,
+     "pieces": 19,
+     "later": 923,
+     "best": false
+    }
+   ]
+  },
+  {
+   "quarter": "2010 Q1",
+   "items": [
+    {
+     "name": "Sewing box retrospot design",
+     "sales": 414,
+     "pieces": 25,
+     "later": 756,
+     "best": false
+    },
+    {
+     "name": "Plasters in tin woodland animals",
+     "sales": 354,
+     "pieces": 128,
+     "later": 4139,
+     "best": true
+    },
+    {
+     "name": "Pack of 6 pannetone gift boxes",
+     "sales": 591,
+     "pieces": 265,
+     "later": 2150,
+     "best": true
+    },
+    {
+     "name": "Mini jigsaw go to the fair",
+     "sales": 67,
+     "pieces": 151,
+     "later": 232,
+     "best": false
+    },
+    {
+     "name": "Hanging metal heart lantern",
+     "sales": 236,
+     "pieces": 140,
+     "later": 3074,
+     "best": true
+    },
+    {
+     "name": "Childs garden rake blue",
+     "sales": 151,
+     "pieces": 77,
+     "later": 209,
+     "best": false
+    },
+    {
+     "name": "Magic drawing slate dolly girl",
+     "sales": 101,
+     "pieces": 241,
+     "later": 813,
+     "best": false
+    },
+    {
+     "name": "Paperweight save the planet",
+     "sales": 56,
+     "pieces": 24,
+     "later": 186,
+     "best": false
+    },
+    {
+     "name": "Daisy garden marker",
+     "sales": 35,
+     "pieces": 26,
+     "later": 480,
+     "best": false
+    }
+   ]
+  },
+  {
+   "quarter": "2011 Q2",
+   "items": [
+    {
+     "name": "Zinc sweetheart wire letter rack",
+     "sales": 45,
+     "pieces": 12,
+     "later": 486,
+     "best": false
+    },
+    {
+     "name": "Small ceramic top storage jar",
+     "sales": 1206,
+     "pieces": 1727,
+     "later": 1396,
+     "best": false
+    },
+    {
+     "name": "Parisienne curio cabinet",
+     "sales": 272,
+     "pieces": 37,
+     "later": 1898,
+     "best": false
+    },
+    {
+     "name": "Rabbit night light",
+     "sales": 742,
+     "pieces": 381,
+     "later": 25081,
+     "best": true
+    },
+    {
+     "name": "Bubblegum ring assorted",
+     "sales": 245,
+     "pieces": 562,
+     "later": 3547,
+     "best": false
+    },
+    {
+     "name": "Paper lantern 5 point star moon",
+     "sales": 25,
+     "pieces": 6,
+     "later": 195,
+     "best": false
+    },
+    {
+     "name": "Jumbo bag pears",
+     "sales": 855,
+     "pieces": 459,
+     "later": 7702,
+     "best": true
+    },
+    {
+     "name": "Glass bon bon jar",
+     "sales": 619,
+     "pieces": 410,
+     "later": 2253,
+     "best": false
+    },
+    {
+     "name": "Lunch bag apple design",
+     "sales": 1291,
+     "pieces": 855,
+     "later": 11220,
+     "best": true
+    }
+   ]
+  }
+ ],
+ "sample": [
+  {
+   "product": "Regency teapot roses",
+   "start": "2011-05-10",
+   "age": 22,
+   "sales": 1298.22,
+   "pieces": 148,
+   "orders": 23,
+   "biggest": 0.1507,
+   "decision": "Keep making",
+   "warning": ""
+  },
+  {
+   "product": "Jumbo bag vintage leaf",
+   "start": "2011-05-06",
+   "age": 26,
+   "sales": 1024.33,
+   "pieces": 526,
+   "orders": 35,
+   "biggest": 0.1747,
+   "decision": "Keep making",
+   "warning": ""
+  },
+  {
+   "product": "Regency tea plate roses",
+   "start": "2011-05-10",
+   "age": 22,
+   "sales": 909.18,
+   "pieces": 574,
+   "orders": 36,
+   "biggest": 0.0766,
+   "decision": "Keep making",
+   "warning": ""
+  },
+  {
+   "product": "Jumbo bag alphabet",
+   "start": "2011-04-11",
+   "age": 51,
+   "sales": 864.9,
+   "pieces": 465,
+   "orders": 21,
+   "biggest": 0.207,
+   "decision": "Keep making",
+   "warning": ""
+  },
+  {
+   "product": "Jumbo bag pears",
+   "start": "2011-05-06",
+   "age": 26,
+   "sales": 854.82,
+   "pieces": 459,
+   "orders": 28,
+   "biggest": 0.386,
+   "decision": "Look again",
+   "warning": ""
+  },
+  {
+   "product": "Regency tea plate green",
+   "start": "2011-05-10",
+   "age": 22,
+   "sales": 737.05,
+   "pieces": 465,
+   "orders": 33,
+   "biggest": 0.0944,
+   "decision": "Look again",
+   "warning": ""
+  },
+  {
+   "product": "Regency tea plate pink",
+   "start": "2011-05-10",
+   "age": 22,
+   "sales": 665.8,
+   "pieces": 416,
+   "orders": 31,
+   "biggest": 0.1045,
+   "decision": "Look again",
+   "warning": ""
+  },
+  {
+   "product": "Zinc herb garden container",
+   "start": "2011-05-11",
+   "age": 21,
+   "sales": 395.93,
+   "pieces": 65,
+   "orders": 19,
+   "biggest": 0.1634,
+   "decision": "Look again",
+   "warning": ""
+  },
+  {
+   "product": "Parisienne sewing box",
+   "start": "2011-05-11",
+   "age": 21,
+   "sales": 366.36,
+   "pieces": 31,
+   "orders": 8,
+   "biggest": 0.2271,
+   "decision": "Stop for now",
+   "warning": ""
+  },
+  {
+   "product": "Parisienne key cabinet",
+   "start": "2011-05-11",
+   "age": 21,
+   "sales": 312.42,
+   "pieces": 52,
+   "orders": 17,
+   "biggest": 0.1472,
+   "decision": "Stop for now",
+   "warning": ""
+  },
+  {
+   "product": "Parisienne curio cabinet",
+   "start": "2011-05-11",
+   "age": 21,
+   "sales": 272.21,
+   "pieces": 37,
+   "orders": 12,
+   "biggest": 0.2403,
+   "decision": "Stop for now",
+   "warning": ""
+  },
+  {
+   "product": "Red metal box top secret",
+   "start": "2011-05-11",
+   "age": 21,
+   "sales": 222.75,
+   "pieces": 27,
+   "orders": 12,
+   "biggest": 0.1481,
+   "decision": "Stop for now",
+   "warning": ""
+  }
+ ]
+}
