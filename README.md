@@ -1,5 +1,7 @@
 # First Firing: can week one pick your next hit?
 
+> **Which new products will be hits?** Keep the third that took the most money in week one and you hold 63% of them.
+
 **You launch a batch of new products. After seven days, which ones do you keep making?** This project tests the answer on 654 real product launches, then turns it into a tracker a small home and gift brand can use every week.
 
 **[Fire the kiln](https://harshpaswanpro.github.io/first-firing/)** (works on a phone too)
@@ -97,3 +99,5 @@ The likely range comes from redrawing the launches 1,000 times. In those redraws
 [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) by Daqing Chen, UCI Machine Learning Repository, CC BY 4.0. See [data/README.md](data/README.md) for what I kept and changed.
 
 This is an independent student project, built with AI assistance. It is not connected with the shop in the data or any other company.
+
+**[See all my projects](https://harshpaswanpro.github.io/)** in one room.
